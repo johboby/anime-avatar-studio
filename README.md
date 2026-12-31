@@ -1,7 +1,7 @@
 # anime-avatar-studio
 
 **在线阅读**：[GitHub](https://github.com/johboby/anime-avatar-studio) ｜ [Gitee](https://gitee.com/deepcy/anime-avatar-studio) ｜ [GitCode](https://gitcode.com/a313136031/anime-avatar-studio)
-**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/anime-avatar-studio/wiki)
+**详细文档**：[docs/index.md](docs/index.md)
 
 
 **不使用大模型的动漫角色生成原型**：分层部件拼装 + 参数化表情/姿态 + 规则上色 + 多格式导出。
