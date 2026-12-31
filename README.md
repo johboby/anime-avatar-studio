@@ -1,6 +1,7 @@
 # anime-avatar-studio
 
 **在线阅读**：[GitHub](https://github.com/johboby/anime-avatar-studio) ｜ [Gitee](https://gitee.com/deepcy/anime-avatar-studio) ｜ [GitCode](https://gitcode.com/a313136031/anime-avatar-studio)
+**在线体验**：[Web 原型（GitHub Pages）](https://johboby.github.io/anime-avatar-studio/)
 **详细文档**：[docs/index.md](docs/index.md)
 
 ![GitHub](https://img.shields.io/badge/GitHub-johboby-181717?logo=github) ![Gitee](https://img.shields.io/badge/Gitee-deepcy-C71D23?logo=gitee) ![GitCode](https://img.shields.io/badge/GitCode-a313136031-0096FF) ![License](https://img.shields.io/badge/License-MIT-green)
