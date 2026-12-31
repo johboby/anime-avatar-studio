@@ -1,0 +1,673 @@
+{
+  "note": "起点 0/5/10 笔 × k=5 × 11 档 rule 权重；未填率按像素计。两个目标（最小未填率 / 最大继承邻色）同时给出，Pareto 前沿为双目标非支配解。w=0 等价 diffusion 取向、w=1 等价 rule 取向（名次积分；颜色始终继承 diffusion 榜）。",
+  "weights": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "starts": [
+    0,
+    5,
+    10
+  ],
+  "k": 5,
+  "presets": {
+    "coverage": 0.8,
+    "balanced": 0.5,
+    "neighbor": 0.2
+  },
+  "regions": 55,
+  "fillableRegions": 22,
+  "monotoneUnfilled": {
+    "0": true,
+    "5": true,
+    "10": true
+  },
+  "paretoFront": {
+    "0": [
+      {
+        "ruleWeight": 0.6,
+        "afterUnfilled": 0.1239,
+        "inheritedColor": 0
+      },
+      {
+        "ruleWeight": 0.7,
+        "afterUnfilled": 0.1239,
+        "inheritedColor": 0
+      },
+      {
+        "ruleWeight": 0.8,
+        "afterUnfilled": 0.1239,
+        "inheritedColor": 0
+      },
+      {
+        "ruleWeight": 0.9,
+        "afterUnfilled": 0.1239,
+        "inheritedColor": 0
+      },
+      {
+        "ruleWeight": 1.0,
+        "afterUnfilled": 0.1239,
+        "inheritedColor": 0
+      }
+    ],
+    "5": [
+      {
+        "ruleWeight": 0.4,
+        "afterUnfilled": 0.063,
+        "inheritedColor": 5
+      },
+      {
+        "ruleWeight": 0.5,
+        "afterUnfilled": 0.063,
+        "inheritedColor": 5
+      },
+      {
+        "ruleWeight": 0.6,
+        "afterUnfilled": 0.063,
+        "inheritedColor": 5
+      },
+      {
+        "ruleWeight": 0.7,
+        "afterUnfilled": 0.0554,
+        "inheritedColor": 4
+      },
+      {
+        "ruleWeight": 0.8,
+        "afterUnfilled": 0.0479,
+        "inheritedColor": 3
+      },
+      {
+        "ruleWeight": 0.9,
+        "afterUnfilled": 0.0479,
+        "inheritedColor": 3
+      },
+      {
+        "ruleWeight": 1.0,
+        "afterUnfilled": 0.0464,
+        "inheritedColor": 2
+      }
+    ],
+    "10": [
+      {
+        "ruleWeight": 0.0,
+        "afterUnfilled": 0.0285,
+        "inheritedColor": 4
+      },
+      {
+        "ruleWeight": 0.1,
+        "afterUnfilled": 0.0285,
+        "inheritedColor": 4
+      },
+      {
+        "ruleWeight": 0.2,
+        "afterUnfilled": 0.0285,
+        "inheritedColor": 4
+      },
+      {
+        "ruleWeight": 0.3,
+        "afterUnfilled": 0.0285,
+        "inheritedColor": 4
+      },
+      {
+        "ruleWeight": 0.4,
+        "afterUnfilled": 0.0265,
+        "inheritedColor": 3
+      },
+      {
+        "ruleWeight": 0.5,
+        "afterUnfilled": 0.0265,
+        "inheritedColor": 3
+      },
+      {
+        "ruleWeight": 0.9,
+        "afterUnfilled": 0.0234,
+        "inheritedColor": 2
+      },
+      {
+        "ruleWeight": 1.0,
+        "afterUnfilled": 0.0234,
+        "inheritedColor": 2
+      }
+    ]
+  },
+  "rows": [
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.0,
+      "weights": {
+        "rule": 0.0,
+        "diffusion": 1.0
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.9889,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": -0.0961,
+      "inheritedColor": 0,
+      "medianArea": 704,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.1,
+      "weights": {
+        "rule": 0.1,
+        "diffusion": 0.9
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.9889,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": -0.0961,
+      "inheritedColor": 0,
+      "medianArea": 704,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.2,
+      "weights": {
+        "rule": 0.2,
+        "diffusion": 0.8
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.9889,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": -0.0961,
+      "inheritedColor": 0,
+      "medianArea": 704,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.3,
+      "weights": {
+        "rule": 0.3,
+        "diffusion": 0.7
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.9889,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": -0.0961,
+      "inheritedColor": 0,
+      "medianArea": 704,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.4,
+      "weights": {
+        "rule": 0.4,
+        "diffusion": 0.6
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.9881,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": -0.0953,
+      "inheritedColor": 0,
+      "medianArea": 718,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.5,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.9255,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": -0.0327,
+      "inheritedColor": 0,
+      "medianArea": 1290,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.6,
+      "weights": {
+        "rule": 0.6,
+        "diffusion": 0.4
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.1239,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": 0.7689,
+      "inheritedColor": 0,
+      "medianArea": 12285,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.7,
+      "weights": {
+        "rule": 0.7,
+        "diffusion": 0.30000000000000004
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.1239,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": 0.7689,
+      "inheritedColor": 0,
+      "medianArea": 12285,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.8,
+      "weights": {
+        "rule": 0.8,
+        "diffusion": 0.19999999999999996
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.1239,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": 0.7689,
+      "inheritedColor": 0,
+      "medianArea": 12285,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 0.9,
+      "weights": {
+        "rule": 0.9,
+        "diffusion": 0.09999999999999998
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.1239,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": 0.7689,
+      "inheritedColor": 0,
+      "medianArea": 12285,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 0,
+      "ruleWeight": 1.0,
+      "weights": {
+        "rule": 1.0,
+        "diffusion": 0.0
+      },
+      "beforeUnfilled": 1.0,
+      "afterUnfilled": 0.1239,
+      "randomBaselineUnfilled": 0.8928,
+      "gainOverRandom": 0.7689,
+      "inheritedColor": 0,
+      "medianArea": 12285,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.0,
+      "weights": {
+        "rule": 0.0,
+        "diffusion": 1.0
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.0887,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": -0.0035,
+      "inheritedColor": 5,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.1,
+      "weights": {
+        "rule": 0.1,
+        "diffusion": 0.9
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.0887,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": -0.0035,
+      "inheritedColor": 5,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.2,
+      "weights": {
+        "rule": 0.2,
+        "diffusion": 0.8
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.0887,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": -0.0035,
+      "inheritedColor": 5,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.3,
+      "weights": {
+        "rule": 0.3,
+        "diffusion": 0.7
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.0668,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": 0.0184,
+      "inheritedColor": 5,
+      "medianArea": 1290,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.4,
+      "weights": {
+        "rule": 0.4,
+        "diffusion": 0.6
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.063,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": 0.0222,
+      "inheritedColor": 5,
+      "medianArea": 1290,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.5,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.063,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": 0.0222,
+      "inheritedColor": 5,
+      "medianArea": 1290,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.6,
+      "weights": {
+        "rule": 0.6,
+        "diffusion": 0.4
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.063,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": 0.0222,
+      "inheritedColor": 5,
+      "medianArea": 1290,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.7,
+      "weights": {
+        "rule": 0.7,
+        "diffusion": 0.30000000000000004
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.0554,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": 0.0298,
+      "inheritedColor": 4,
+      "medianArea": 3152,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.8,
+      "weights": {
+        "rule": 0.8,
+        "diffusion": 0.19999999999999996
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.0479,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": 0.0373,
+      "inheritedColor": 3,
+      "medianArea": 3152,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 0.9,
+      "weights": {
+        "rule": 0.9,
+        "diffusion": 0.09999999999999998
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.0479,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": 0.0373,
+      "inheritedColor": 3,
+      "medianArea": 3152,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "ruleWeight": 1.0,
+      "weights": {
+        "rule": 1.0,
+        "diffusion": 0.0
+      },
+      "beforeUnfilled": 0.1239,
+      "afterUnfilled": 0.0464,
+      "randomBaselineUnfilled": 0.0852,
+      "gainOverRandom": 0.0388,
+      "inheritedColor": 2,
+      "medianArea": 3152,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.0,
+      "weights": {
+        "rule": 0.0,
+        "diffusion": 1.0
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0285,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": -0.0037,
+      "inheritedColor": 4,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.1,
+      "weights": {
+        "rule": 0.1,
+        "diffusion": 0.9
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0285,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": -0.0037,
+      "inheritedColor": 4,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.2,
+      "weights": {
+        "rule": 0.2,
+        "diffusion": 0.8
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0285,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": -0.0037,
+      "inheritedColor": 4,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.3,
+      "weights": {
+        "rule": 0.3,
+        "diffusion": 0.7
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0285,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": -0.0037,
+      "inheritedColor": 4,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 1,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.4,
+      "weights": {
+        "rule": 0.4,
+        "diffusion": 0.6
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0265,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": -0.0017,
+      "inheritedColor": 3,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.5,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0265,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": -0.0017,
+      "inheritedColor": 3,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.6,
+      "weights": {
+        "rule": 0.6,
+        "diffusion": 0.4
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0241,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": 0.0007,
+      "inheritedColor": 2,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.7,
+      "weights": {
+        "rule": 0.7,
+        "diffusion": 0.30000000000000004
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0241,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": 0.0007,
+      "inheritedColor": 2,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.8,
+      "weights": {
+        "rule": 0.8,
+        "diffusion": 0.19999999999999996
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0241,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": 0.0007,
+      "inheritedColor": 2,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 0.9,
+      "weights": {
+        "rule": 0.9,
+        "diffusion": 0.09999999999999998
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0234,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": 0.0014,
+      "inheritedColor": 2,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "ruleWeight": 1.0,
+      "weights": {
+        "rule": 1.0,
+        "diffusion": 0.0
+      },
+      "beforeUnfilled": 0.0464,
+      "afterUnfilled": 0.0234,
+      "randomBaselineUnfilled": 0.0248,
+      "gainOverRandom": 0.0014,
+      "inheritedColor": 2,
+      "medianArea": 1259,
+      "smallByGlobalMedian": 0,
+      "suggestionErrors": []
+    }
+  ],
+  "conclusion": "未填率随 rule 权重单调改善，但邻色继承与候选面积随之下降；不存在同时最优的单一权重，应按场景选档（默认 balanced 0.5）。"
+}

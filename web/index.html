@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 空 data URI 图标：避免静态托管时浏览器自动请求 /favicon.ico 产生 404，且零网络请求 -->
+<link rel="icon" href="data:,">
+<title>anime-avatar-studio · 非大模型动漫角色工作台</title>
+<style>
+  :root{--bg:#f6f7fb;--card:#fff;--line:#e6e8f0;--ink:#242735;--muted:#7a8095;--accent:#6c5ce7;--accent2:#ff6b81;--ok:#16a085}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  header{background:linear-gradient(100deg,#6c5ce7,#8e7bff);color:#fff;padding:16px 26px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  header h1{margin:0;font-size:19px;letter-spacing:.3px}
+  header .sub{font-size:12.5px;opacity:.88}
+  header .badge{margin-left:auto;font-size:12px;background:rgba(255,255,255,.18);padding:5px 11px;border-radius:20px}
+  .layout{display:grid;grid-template-columns:290px minmax(520px,1fr) 270px;gap:16px;padding:16px;max-width:1500px;margin:0 auto}
+  .col{display:flex;flex-direction:column;gap:12px;min-width:0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 15px;box-shadow:0 1px 3px rgba(30,35,70,.04)}
+  .card h2{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px;text-transform:uppercase}
+  .slot{margin-bottom:11px}
+  .slot:last-child{margin-bottom:0}
+  .slot-label{font-size:12px;color:var(--muted);margin-bottom:5px;display:flex;justify-content:space-between}
+  .chips{display:flex;flex-wrap:wrap;gap:5px}
+  button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:5px 9px;font-size:12.5px;transition:.12s}
+  button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+  button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  button:disabled{opacity:.38;cursor:not-allowed;text-decoration:line-through}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff;padding:8px 13px;font-weight:600}
+  button.ghost{background:#f3f2ff;border-color:#e3e0ff;color:var(--accent)}
+  .row{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+  .row.split>button{flex:1}
+  .stage{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;min-height:540px}
+  #canvas{display:block;width:512px;height:512px;max-width:100%;cursor:crosshair;image-rendering:auto}
+  .stage-hint{position:absolute;left:14px;top:12px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;padding:5px 9px;font-size:12px;color:var(--muted);pointer-events:none}
+  .tabs{display:flex;gap:6px;margin-bottom:2px}
+  .tabs button{flex:1;padding:8px}
+  .tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .slider{display:grid;grid-template-columns:64px 1fr 40px;gap:8px;align-items:center;margin-bottom:7px;font-size:12px}
+  .slider input{width:100%;accent-color:var(--accent)}
+  .slider .v{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+  .swatches{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+  .sw{width:26px;height:26px;border-radius:7px;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}
+  .sw.on{box-shadow:0 0 0 2px var(--accent)}
+  .colorrow{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:12px}
+  .colorrow .k{width:52px;color:var(--muted)}
+  .status{font-size:12px;color:var(--muted);line-height:1.7;font-variant-numeric:tabular-nums}
+  .status b{color:var(--ok);font-weight:600}
+  .note{font-size:11.5px;color:var(--muted);margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
+  .pill{display:inline-block;background:#f0eeff;color:var(--accent);border-radius:20px;padding:2px 8px;font-size:11px;margin-right:4px}
+  .warn{background:#fff4e5;color:#a8641b;border-radius:8px;padding:7px 9px;font-size:11.5px}
+  @media(max-width:1150px){.layout{grid-template-columns:1fr 1fr}.col:last-child{grid-column:1/-1}}
+  /* 手机竖屏：单栏、画布按容器等比缩放、控件可点。仅作用于窄屏，不改桌面布局与渲染分辨率 */
+  @media(max-width:760px){
+    header{padding:12px 14px;gap:8px}
+    header h1{font-size:16px}
+    header .sub{font-size:11px}
+    .layout{display:flex;flex-direction:column;gap:10px;padding:10px}
+    .col{width:100%;min-width:0}
+    .card{padding:11px 12px}
+    .stage{min-height:0;padding:8px}
+    #canvas{width:100%;height:auto;aspect-ratio:1/1}
+    .stage-hint{left:10px;top:8px;font-size:11px}
+    .slider{grid-template-columns:56px 1fr 36px}
+    .row{gap:6px}
+    .row.split>button{min-width:0}
+    button{padding:6px 8px;font-size:12px}
+    button.primary{padding:8px 11px}
+    .sw{width:24px;height:24px}
+    .swatches{gap:5px}
+    select,input[type=number]{max-width:100%}
+    textarea{font-size:11px !important}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>anime-avatar-studio</h1>
+  <span class="sub">分层部件 · 参数化表情 · 规则上色 · 端侧导出 —— 不使用大模型</span>
+  <span class="badge" id="badge">加载中…</span>
+</header>
+
+<div class="layout">
+  <!-- 左：部件与兼容规则 -->
+  <div class="col">
+    <div class="card">
+      <h2>部件槽位 <span id="slotCount" style="float:right;text-transform:none"></span></h2>
+      <div id="slots"></div>
+      <div class="note">被兼容规则拒绝的部件会置灰；槽位顺序 = 绘制层序，图层序与部件序解耦。</div>
+    </div>
+    <div class="card">
+      <h2>兼容规则</h2>
+      <div id="rules" class="status"></div>
+    </div>
+    <div class="card">
+      <h2>部件包与授权</h2>
+      <div id="packInfo" class="status"></div>
+      <div class="row" style="margin-top:9px;border-top:1px dashed var(--line);padding-top:9px">
+        <button class="ghost" id="btnPackUpload">＋ 载入部件包</button>
+        <button id="btnPackClear">清空自定义包</button>
+        <input id="packFile" type="file" accept=".json,application/json" multiple style="display:none">
+      </div>
+      <div id="packMsg" style="font-size:11.5px;margin-top:6px"></div>
+      <div class="note">运行时沙箱校验：只解析 JSON、核对图元类型/id 冲突/授权四标志，不执行包内代码；校验通过后合并进资产库并重建槽位。非商用包会在上方标记发布阻断。</div>
+    </div>
+  </div>
+
+  <!-- 中：画布与模式 -->
+  <div class="col">
+    <div class="tabs">
+      <button id="tabChar" class="on">角色预览</button>
+      <button id="tabPaint">区域上色（笔触吸附）</button>
+    </div>
+    <div class="stage">
+      <canvas id="canvas" width="512" height="512"></canvas>
+      <div class="stage-hint" id="hint">画布 512×512 · 分层渲染</div>
+    </div>
+    <div class="card" id="paintBar" style="display:none">
+      <div class="row" style="margin-bottom:9px">
+        <span class="pill" id="regionInfo">区域分析尚未运行</span>
+        <span style="font-size:12px;color:var(--muted)">当前颜色：</span>
+        <span id="curColor" class="sw" style="width:22px;height:22px"></span>
+      </div>
+      <div class="row">
+        <button class="ghost" id="btnHighlight">区域高亮</button>
+        <button class="ghost" id="btnAuto">一键智能填充</button>
+        <button class="ghost" id="btnAdjacent">填充相邻区域</button>
+        <button id="btnResetPaint">重置上色</button>
+      </div>
+      <div class="row" style="margin-top:8px;border-top:1px dashed var(--line);padding-top:9px">
+        <button class="ghost" id="btnSuggest">✦ 采纳建议（top 5）</button>
+        <button id="btnSuggestToggle">建议位：开</button>
+        <select id="suggestProvider" style="padding:5px 8px;border:1px solid var(--line);border-radius:8px">
+          <option value="rule">面积优先</option>
+          <option value="diffusion">颜色扩散</option>
+          <option value="hybrid">Borda 融合</option>
+        </select>
+        <select id="suggestWeight" style="padding:5px 8px;border:1px solid var(--line);border-radius:8px" disabled title="仅 Borda 融合模式可用；默认档由多步交互模拟评测确定">
+          <option value="0.8" selected>偏向覆盖率</option>
+          <option value="0.5">均衡</option>
+          <option value="0.2">偏向邻色</option>
+        </select>
+        <span id="suggestInfo" style="font-size:11.5px;color:var(--muted)"></span>
+      </div>
+      <div class="note">点击画布任意位置：笔触吸附到命中的闭合连通域。建议位只产出<b>候选</b>，经色板校验与确认后才落笔；关闭后主流程照常可用（对应阶段二硬要求）。上色按区域像素索引增量写入，不重算全图。</div>
+    </div>
+    <div class="card">
+      <h2>参数动画（关键帧时间轴）</h2>
+      <div class="row" style="margin-bottom:8px">
+        <button class="primary" id="btnPlay">▶ 播放动画</button>
+        <input id="playRange" type="range" min="0" max="100" value="0" style="flex:1;accent-color:var(--accent)">
+        <span id="playT" style="font-size:12px;color:var(--muted);width:44px;text-align:right">0.00s</span>
+        <button id="expClip" title="导出动画 clip JSON">clip</button>
+      </div>
+      <div class="row" style="margin-bottom:6px">
+        <button id="btnClipEdit">编辑关键帧 JSON</button>
+        <button id="btnClipImport">导入 clip</button>
+        <button id="btnViseme" class="ghost">音素口型轨</button>
+        <button id="btnVisemeImport" class="ghost">导入音素轨</button>
+        <input id="clipFile" type="file" accept=".json,application/json" style="display:none">
+        <input id="visemeFile" type="file" accept=".json,application/json" style="display:none">
+        <span id="clipInfo" style="font-size:11.5px;color:var(--muted)"></span>
+      </div>
+      <textarea id="clipEditor" spellcheck="false" style="display:none;width:100%;height:150px;font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;resize:vertical"></textarea>
+      <div class="row" id="clipEditBar" style="display:none;margin-top:6px">
+        <button class="primary" id="btnClipApply">应用并校验</button>
+        <button id="btnClipReset">恢复默认</button>
+      </div>
+      <div class="row" style="margin-top:7px">
+        <span style="font-size:12px;color:var(--muted)">姿态预设</span>
+        <input id="poseStrength" type="range" min="0" max="100" value="100" style="flex:1;min-width:80px;accent-color:var(--accent)">
+        <span id="poseT" style="font-size:12px;color:var(--muted);width:32px;text-align:right">1.00</span>
+      </div>
+      <div class="row" id="poseChips" style="margin-top:5px"></div>
+      <div class="note">待机循环 2s / 24fps，含眨眼、呼吸式歪头、视线漂移与笑意起伏；按曲线插值采样参数，不重绘也不调用模型。clip 可编辑/导入，姿态预设按分段曲线平滑过渡；音素轨由外部对齐时间轴转成 clip（不做语音识别、不解码音频），三轨驱动 smile / browRaise / mouthOpen；载入「张嘴口型工作室」部件包才能看到实际张嘴。</div>
+    </div>
+    <div class="card">
+      <h2>变体探索（一次看多个，选中再编辑）</h2>
+      <div class="row" style="margin-bottom:8px">
+        <span style="font-size:12px;color:var(--muted)">候选数</span>
+        <select id="variantCount" style="padding:5px 8px;border:1px solid var(--line);border-radius:8px">
+          <option value="4">4</option>
+          <option value="8" selected>8</option>
+          <option value="12">12</option>
+        </select>
+        <button class="primary" id="btnVariants">生成变体板</button>
+        <button id="btnVariantsSheet" class="ghost">导出联系表</button>
+        <span id="variantMsg" style="font-size:11.5px;color:var(--muted)"></span>
+      </div>
+      <canvas id="variantCanvas" width="512" height="256" style="display:block;width:100%;height:auto;max-width:100%;border:1px solid var(--line);border-radius:8px;cursor:pointer"></canvas>
+      <div class="note">候选 seed 由跨运行时同构的确定性序列派生（与 Python CLI `variants` 一致）；每格按矢量重绘缩略图，点击格子经 `A.validate` 闸门采纳为当前角色。变体板只围绕生成时的角色，换角色后会明确标注"待重新生成"，不会冒充当前角色的候选。全程零网络、零模型。</div>
+    </div>
+    <div class="card">
+      <h2>操作</h2>
+      <div class="row split" style="margin-bottom:8px">
+        <button class="primary" id="btnRandom">🎲 随机生成</button>
+        <button id="btnUndo">↶ 撤销</button>
+        <button id="btnRedo">↷ 重做</button>
+      </div>
+      <div class="row" style="margin-bottom:8px">
+        <span style="font-size:12px;color:var(--muted)">seed</span>
+        <input id="seed" type="number" value="42" style="width:90px;padding:5px 8px;border:1px solid var(--line);border-radius:8px">
+        <button id="btnSeed">按 seed 复现</button>
+        <button id="btnRes" class="ghost">切换分辨率</button>
+        <button id="btnReg" class="ghost">资产库：基础</button>
+      </div>
+      <div class="row" style="margin-bottom:8px;border-top:1px dashed var(--line);padding-top:9px">
+        <button id="btnSaveDraft" class="ghost">保存本机</button>
+        <button id="btnLoadDraft">恢复本机</button>
+        <button id="btnClearDraft">清除存档</button>
+        <span id="draftMsg" style="font-size:11.5px;color:var(--muted)"></span>
+      </div>
+      <div class="row" style="margin-bottom:8px;border-top:1px dashed var(--line);padding-top:9px">
+        <button id="btnCharImport" class="ghost">导入角色 JSON</button>
+        <button id="btnShareLink" class="ghost">生成分享链接</button>
+        <button id="btnShareClear">清除链接</button>
+        <input id="charFile" type="file" accept=".json,application/json" style="display:none">
+        <span id="shareMsg" style="font-size:11.5px;color:var(--muted)"></span>
+      </div>
+      <div class="row" style="margin-bottom:6px">
+        <input id="shareUrl" readonly placeholder="分享链接：角色状态编码进 URL hash，零网络、零后端" style="flex:1;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:8px;font-size:11.5px;color:var(--muted)">
+      </div>
+      <div class="note">分辨率切换为矢量重绘（非位图放大）；资产库切换会加载 3 个创作者部件包。本机存档用 localStorage，仅存角色状态与建议位档位；不联网、不上传，file:// 下若浏览器禁用存储会明确提示。导入角色与分享链接都先过 `A.validate` 闸门，非法或资产库不兼容的角色不会覆盖当前状态；链接只含 URL hash，不产生任何请求、不需要服务端。</div>
+    </div>
+  </div>
+
+  <!-- 右：色板、滑杆、导出、状态 -->
+  <div class="col">
+    <div class="card">
+      <h2>色板约束</h2>
+      <div id="colorRows"></div>
+      <div class="note" style="margin-top:4px">阴影色由所选色自动派生；所有输出颜色必须落在受控色槽内。</div>
+    </div>
+    <div class="card">
+      <h2>表情与姿态滑杆</h2>
+      <div id="sliders"></div>
+      <div class="note">一条滑杆 = 一组图元变换的命名映射表（scale / translate / rotate），非图像重绘。</div>
+    </div>
+    <div class="card">
+      <h2>导出</h2>
+      <div class="row">
+        <button id="expPng">PNG</button>
+        <button id="expSvg">分层 SVG</button>
+        <button id="expJson">角色 JSON</button>
+        <button id="expBom">许可 BOM</button>
+      </div>
+      <div class="row" style="margin-top:8px;border-top:1px dashed var(--line);padding-top:9px">
+        <select id="animFmt" style="padding:5px 8px;border:1px solid var(--line);border-radius:8px">
+          <option value="apng">APNG</option>
+          <option value="apngdelta">APNG 帧差分</option>
+          <option value="gif">GIF89a</option>
+        </select>
+        <select id="animSize" style="padding:5px 8px;border:1px solid var(--line);border-radius:8px">
+          <option value="512">512px</option>
+          <option value="1024">1024px</option>
+        </select>
+        <select id="animPalette" style="padding:5px 8px;border:1px solid var(--line);border-radius:8px">
+          <option value="332">GIF: 固定色板</option>
+          <option value="median">GIF: 中位切割</option>
+          <option value="delta">GIF: 帧差分+局部色表</option>
+          <option value="octree">GIF: 八叉树量化</option>
+        </select>
+        <label style="font-size:12px;color:var(--muted);display:inline-flex;align-items:center;gap:4px;white-space:nowrap">
+          <input id="animDither" type="checkbox" style="accent-color:var(--accent)"> 误差扩散
+        </label>
+        <button class="primary" id="expAnim">导出动画</button>
+        <span id="animMsg" style="font-size:11.5px;color:var(--muted)"></span>
+      </div>
+      <div class="note">流式编码：逐帧送 Worker 压缩，内存上限 O(单帧+压缩结果)，因此支持 1024px × 48 帧。APNG 走 CRC32+zlib+动画 chunk，GIF 四模式（3-3-2 固定、中位切割、帧差分+局部色表、八叉树）全部走流式会话，均支持 1024px：帧差分的画布状态在 Worker 内，全局色表则先缓存无损压缩帧、finish 时两遍解压，峰值内存不随帧数线性增长。**误差扩散**（Floyd–Steinberg）两种语义：全局色表模式下区域平均色误差显著下降，代价是逐像素噪声与体积约 2×；帧差分模式下只在变化矩形内的变化像素上扩散，局部色表项数与透明索引语义不变。APNG 另可选**帧差分**：依据 W3C PNG 第三版 fcTL 的局部帧能力，只压缩变化矩形且首帧仍是全幅 IDAT（静态降级显示第一帧）。Worker 不可用时降级一次性编码并回退 512px。不生成 .psd / .moc3 二进制。</div>
+    </div>
+    <div class="card">
+      <h2>端侧状态</h2>
+      <div class="status" id="status"></div>
+      <div class="warn" style="margin-top:9px">零网络请求 · 零神经网络 · 零云端推理。仅 Canvas 2D + 原生 JS。</div>
+    </div>
+  </div>
+</div>
+
+<script src="registry.js"></script>
+<script src="registry_extended.js"></script>
+<script src="packs.js"></script>
+<script src="engine.js"></script>
+<script src="worker_bundle.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

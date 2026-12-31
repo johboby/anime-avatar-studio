@@ -1,0 +1,153 @@
+{
+  "schema": "aas.pack/0.1",
+  "id": "pack_mouth_studio",
+  "name": "张嘴口型工作室",
+  "version": "1.0.0",
+  "creator": "AAS 程序化生成器",
+  "licenseSpdx": "CC0-1.0",
+  "usage": {
+    "personal": true,
+    "commercial": true,
+    "derivative": true,
+    "redistribution": true
+  },
+  "description": "morph.param=mouthOpen 演示：音素轨驱动的椭圆张嘴部件",
+  "colorOptions": {},
+  "parts": {
+    "mouth": [
+      {
+        "id": "mo_open_small",
+        "label": "张嘴·小",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [],
+        "layers": [
+          {
+            "name": "mouth",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  234.0,
+                  321,
+                  278.0,
+                  355
+                ],
+                "fill": "$accent",
+                "stroke": "$line",
+                "stroke_width": 2.5,
+                "morph": {
+                  "param": "mouthOpen",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    0.12,
+                    0.85
+                  ],
+                  "anchor": [
+                    256,
+                    338
+                  ]
+                }
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    230.0,
+                    322
+                  ],
+                  [
+                    256,
+                    318
+                  ],
+                  [
+                    282.0,
+                    322
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "morph": {
+                  "param": "mouthOpen",
+                  "kind": "translate",
+                  "dy": -6
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mo_open_wide",
+        "label": "张嘴·大",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [],
+        "layers": [
+          {
+            "name": "mouth",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  226.0,
+                  321,
+                  286.0,
+                  355
+                ],
+                "fill": "$accent",
+                "stroke": "$line",
+                "stroke_width": 2.5,
+                "morph": {
+                  "param": "mouthOpen",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    0.12,
+                    1.0
+                  ],
+                  "anchor": [
+                    256,
+                    338
+                  ]
+                }
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    222.0,
+                    322
+                  ],
+                  [
+                    256,
+                    318
+                  ],
+                  [
+                    290.0,
+                    322
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "morph": {
+                  "param": "mouthOpen",
+                  "kind": "translate",
+                  "dy": -6
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "compatibility": []
+}

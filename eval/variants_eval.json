@@ -1,0 +1,290 @@
+{
+  "note": "变体板量化评测：候选 seed 由跨运行时同构 LCG 派生；角色内容仍由各运行时既有确定性生成器采样，本表只比较结构量与 seed 序列，不比较参数快照值（JS 用 FNV-1a、Python 用 SHA256）。",
+  "base": 4242,
+  "n": 8,
+  "seeds": [
+    2139320450,
+    1309698411,
+    3814612217,
+    4000565480,
+    807008196,
+    3991501481,
+    2788087811,
+    1625811790
+  ],
+  "uniqueSeeds": 8,
+  "uniqueCombos": 8,
+  "uniquePalettes": 8,
+  "comboDiversity": 1.0,
+  "paletteDiversity": 1.0,
+  "validationErrors": 0,
+  "layerCounts": [
+    8,
+    8,
+    9,
+    8,
+    9,
+    8,
+    8,
+    8
+  ],
+  "shapeCounts": [
+    25,
+    26,
+    26,
+    31,
+    32,
+    29,
+    25,
+    26
+  ],
+  "nonCommercialBlockers": [],
+  "combos": [
+    "d2162ab7a74f",
+    "2e6353503f87",
+    "d6ba306e858d",
+    "db094fd6d829",
+    "e8b9a09a9f96",
+    "0d29c44ccc33",
+    "b447996145e6",
+    "8513e0c638fc"
+  ],
+  "characters": [
+    {
+      "seed": 2139320450,
+      "id": "char-2139320450",
+      "parts": {
+        "back_hair": "bh_short",
+        "outfit": "of_kimono",
+        "face": "fc_round",
+        "brows": "br_soft",
+        "eyes": "ey_sharp",
+        "mouth": "mo_cat",
+        "front_hair": "fh_ahoge",
+        "accessory": "ac_none"
+      },
+      "colors": {
+        "line": "#3b3340",
+        "white": "#ffffff",
+        "highlight": "#ffffff",
+        "skin": "#ffe6d5",
+        "skinShade": "#ffc59d",
+        "blush": "#ffb3bd",
+        "hair": "#74b9ff",
+        "hairShade": "#007dfc",
+        "iris": "#a29bfe",
+        "cloth": "#ffeaa7",
+        "clothShade": "#ffe07d",
+        "accent": "#e84393"
+      },
+      "comboKey": "d2162ab7a74f",
+      "parameterSnapshot": "0a983023dc9f0318"
+    },
+    {
+      "seed": 1309698411,
+      "id": "char-1309698411",
+      "parts": {
+        "back_hair": "bh_long",
+        "outfit": "of_hoodie",
+        "face": "fc_slim",
+        "brows": "br_angled",
+        "eyes": "ey_sharp",
+        "mouth": "mo_smile",
+        "front_hair": "fh_ahoge"
+      },
+      "colors": {
+        "line": "#3b3340",
+        "white": "#ffffff",
+        "highlight": "#ffffff",
+        "skin": "#eec2a4",
+        "skinShade": "#e6a77b",
+        "blush": "#ffb3bd",
+        "hair": "#e17055",
+        "hairShade": "#b33c20",
+        "iris": "#a29bfe",
+        "cloth": "#2d3436",
+        "clothShade": "#3d4649",
+        "accent": "#00cec9"
+      },
+      "comboKey": "2e6353503f87",
+      "parameterSnapshot": "4272ae96957b89aa"
+    },
+    {
+      "seed": 3814612217,
+      "id": "char-3814612217",
+      "parts": {
+        "back_hair": "bh_short",
+        "outfit": "of_sailor",
+        "face": "fc_round",
+        "brows": "br_soft",
+        "eyes": "ey_sharp",
+        "mouth": "mo_smile",
+        "front_hair": "fh_side",
+        "accessory": "ac_glasses"
+      },
+      "colors": {
+        "line": "#3b3340",
+        "white": "#ffffff",
+        "highlight": "#ffffff",
+        "skin": "#eec2a4",
+        "skinShade": "#e6a77b",
+        "blush": "#ffb3bd",
+        "hair": "#f3a683",
+        "hairShade": "#e85816",
+        "iris": "#4aa8ff",
+        "cloth": "#dfe6f5",
+        "clothShade": "#bbcaea",
+        "accent": "#fdcb6e"
+      },
+      "comboKey": "d6ba306e858d",
+      "parameterSnapshot": "f90cdeb3c7edc4ba"
+    },
+    {
+      "seed": 4000565480,
+      "id": "char-4000565480",
+      "parts": {
+        "back_hair": "bh_twin",
+        "outfit": "of_sailor",
+        "face": "fc_slim",
+        "brows": "br_soft",
+        "eyes": "ey_bright",
+        "mouth": "mo_cat",
+        "front_hair": "fh_bangs"
+      },
+      "colors": {
+        "line": "#3b3340",
+        "white": "#ffffff",
+        "highlight": "#ffffff",
+        "skin": "#ffe6d5",
+        "skinShade": "#ffc59d",
+        "blush": "#ffb3bd",
+        "hair": "#a29bfe",
+        "hairShade": "#2919fd",
+        "iris": "#4aa8ff",
+        "cloth": "#0984e3",
+        "clothShade": "#0877cc",
+        "accent": "#00cec9"
+      },
+      "comboKey": "db094fd6d829",
+      "parameterSnapshot": "f3c425c85bdb079e"
+    },
+    {
+      "seed": 807008196,
+      "id": "char-807008196",
+      "parts": {
+        "back_hair": "bh_short",
+        "outfit": "of_hoodie",
+        "face": "fc_round",
+        "brows": "br_angled",
+        "eyes": "ey_bright",
+        "mouth": "mo_neutral",
+        "front_hair": "fh_bangs",
+        "accessory": "ac_ribbon"
+      },
+      "colors": {
+        "line": "#3b3340",
+        "white": "#ffffff",
+        "highlight": "#ffffff",
+        "skin": "#ffe6d5",
+        "skinShade": "#ffc59d",
+        "blush": "#ffb3bd",
+        "hair": "#f3a683",
+        "hairShade": "#e85816",
+        "iris": "#a29bfe",
+        "cloth": "#ffeaa7",
+        "clothShade": "#ffe07d",
+        "accent": "#ff6b81"
+      },
+      "comboKey": "e8b9a09a9f96",
+      "parameterSnapshot": "f260ec97af11f5bc"
+    },
+    {
+      "seed": 3991501481,
+      "id": "char-3991501481",
+      "parts": {
+        "back_hair": "bh_short",
+        "outfit": "of_hoodie",
+        "face": "fc_slim",
+        "brows": "br_soft",
+        "eyes": "ey_bright",
+        "mouth": "mo_smile",
+        "front_hair": "fh_bangs"
+      },
+      "colors": {
+        "line": "#3b3340",
+        "white": "#ffffff",
+        "highlight": "#ffffff",
+        "skin": "#f8d9c0",
+        "skinShade": "#f3bc90",
+        "blush": "#ffb3bd",
+        "hair": "#6c5ce7",
+        "hairShade": "#2f1cbf",
+        "iris": "#a29bfe",
+        "cloth": "#ffeaa7",
+        "clothShade": "#ffe07d",
+        "accent": "#fdcb6e"
+      },
+      "comboKey": "0d29c44ccc33",
+      "parameterSnapshot": "1aeeb4f766b636b9"
+    },
+    {
+      "seed": 2788087811,
+      "id": "char-2788087811",
+      "parts": {
+        "back_hair": "bh_long",
+        "outfit": "of_sailor",
+        "face": "fc_round",
+        "brows": "br_soft",
+        "eyes": "ey_sharp",
+        "mouth": "mo_neutral",
+        "front_hair": "fh_bangs",
+        "accessory": "ac_none"
+      },
+      "colors": {
+        "line": "#3b3340",
+        "white": "#ffffff",
+        "highlight": "#ffffff",
+        "skin": "#f8d9c0",
+        "skinShade": "#f3bc90",
+        "blush": "#ffb3bd",
+        "hair": "#e17055",
+        "hairShade": "#b33c20",
+        "iris": "#ff7675",
+        "cloth": "#0984e3",
+        "clothShade": "#0877cc",
+        "accent": "#00cec9"
+      },
+      "comboKey": "b447996145e6",
+      "parameterSnapshot": "9b4475ea4e60d087"
+    },
+    {
+      "seed": 1625811790,
+      "id": "char-1625811790",
+      "parts": {
+        "back_hair": "bh_long",
+        "outfit": "of_kimono",
+        "face": "fc_round",
+        "brows": "br_soft",
+        "eyes": "ey_sharp",
+        "mouth": "mo_cat",
+        "front_hair": "fh_ahoge"
+      },
+      "colors": {
+        "line": "#3b3340",
+        "white": "#ffffff",
+        "highlight": "#ffffff",
+        "skin": "#ffe6d5",
+        "skinShade": "#ffc59d",
+        "blush": "#ffb3bd",
+        "hair": "#6c5ce7",
+        "hairShade": "#2f1cbf",
+        "iris": "#55efc4",
+        "cloth": "#2d3436",
+        "clothShade": "#3d4649",
+        "accent": "#fdcb6e"
+      },
+      "comboKey": "8513e0c638fc",
+      "parameterSnapshot": "587aa8243ddf829e"
+    }
+  ]
+}

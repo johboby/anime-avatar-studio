@@ -1,0 +1,27 @@
+{
+  "rounds": 30,
+  "registryVersion": "0.1.0+packs-fe564083238e-0b5c0538f536-b0ced8ee8fc3",
+  "wallSeconds": 8.27,
+  "workflow": "generate→validate→render→svg→analyze→colorize→snapshot",
+  "metrics": {
+    "异常轮数": 0,
+    "契约校验错误数": 0,
+    "上色越界像素": 0,
+    "被拒笔触数": 0,
+    "单轮时延P50(ms)": 275.95,
+    "单轮时延P95(ms)": 291.09,
+    "单轮时延最大(ms)": 294.72,
+    "冷启动RSS(MB)": 21.4,
+    "预热后起止RSS(MB)": [
+      37.5,
+      37.6
+    ],
+    "预热后RSS增长(MB)": 0.1,
+    "预热轮数": 10,
+    "未填率均值": 0.0896
+  },
+  "exceptions": [],
+  "errors": [],
+  "note": "短时连续压测基线，非 8 小时长时稳定性测试；RSS 受 Python 分配器影响，仅作回归参考",
+  "pass": true
+}

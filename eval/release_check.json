@@ -1,0 +1,142 @@
+{
+  "note": "一键落地验收：把 README / 合规清单的发布条件变成可执行 go/no-go。全链不联网、不调用大模型；`--quick` 跳过单测与双运行时校验。",
+  "mode": "full",
+  "checks": [
+    {
+      "name": "必需文件清单",
+      "ok": true,
+      "detail": "34 项"
+    },
+    {
+      "name": "运行依赖 Pillow / numpy",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "前端零网络调用静态扫描",
+      "ok": true,
+      "detail": "仅 SVG 命名空间字面量"
+    },
+    {
+      "name": "零神经网络 / 零云端推理",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "结构指纹可用性",
+      "ok": true,
+      "detail": "5 用例"
+    },
+    {
+      "name": "provider 评测 27 组",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "权重扫描 33 组 / 单调性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "三 voter 研究结论",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "多步模拟 21 条 / 默认档决策",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "真实浏览器 3 轮 / 21 次导出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "静态站点部署实测（dist/ 发布目录）",
+      "ok": true,
+      "detail": "4 场景 / dist 实测"
+    },
+    {
+      "name": "Worker 降级路径实测 GO",
+      "ok": true,
+      "detail": "3 降级导出 / 512px 回退"
+    },
+    {
+      "name": "角色复用闭环实测 GO",
+      "ok": true,
+      "detail": "导入/分享/负例/file:// 全通过 · hash 1073 B"
+    },
+    {
+      "name": "变体探索实测 GO",
+      "ok": true,
+      "detail": "8 候选 / 组合多样性 1.0 · dHash 均值 10.0"
+    },
+    {
+      "name": "CI 配置存在且调用发布闸门",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "默认档分离（UI 0.8 / 引擎 0.5）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "许可 BOM 发布阻断项可识别",
+      "ok": true,
+      "detail": "基础库 0 包 / 无阻断；扩展库识别 1 个非商用阻断"
+    },
+    {
+      "name": "静态交付物完整且轻量",
+      "ok": true,
+      "detail": "dist/ 7 文件 / 389.8 KB · 哈希 02a3abce8f043d26"
+    },
+    {
+      "name": "发布目录与源码逐字节一致",
+      "ok": true,
+      "detail": "PASS  7 个运行时文件 / 399,169 B 一致，版本哈希 02a3abce8f043d26"
+    },
+    {
+      "name": "手机竖屏实测 GO",
+      "ok": true,
+      "detail": "390×844 · 存档/上色/导出 GO"
+    },
+    {
+      "name": "资产/Worker 构建链",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Worker bundle 构建",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "单元测试",
+      "ok": true,
+      "detail": "OK"
+    },
+    {
+      "name": "双运行时一致性校验",
+      "ok": true,
+      "detail": "双运行时一致性：5 用例 / 43 图层 / 144 图元，差异 0 处"
+    },
+    {
+      "name": "CLI 冒烟",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "total": 25,
+  "passed": 25,
+  "failed": [],
+  "decision": "GO",
+  "releaseGates": [
+    "零外部网络调用（静态扫描 + 真实浏览器实测双重验证）",
+    "零神经网络 / 零云端推理",
+    "双运行时一致性差异 0 处",
+    "全部评测产物可复查且结论未被篡改",
+    "许可 BOM 非商用阻断项可识别"
+  ]
+}

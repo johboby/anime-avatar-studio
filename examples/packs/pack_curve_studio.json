@@ -1,0 +1,849 @@
+{
+  "schema": "aas.pack/0.1",
+  "id": "pack_curve_studio",
+  "name": "曲线表情工作室",
+  "version": "1.0.0",
+  "creator": "AAS 程序化生成器",
+  "licenseSpdx": "CC0-1.0",
+  "usage": {
+    "personal": true,
+    "commercial": true,
+    "derivative": true,
+    "redistribution": true
+  },
+  "description": "morph.curve 演示：同一 blink 滑杆在 4 种分段曲线下产生不同闭合节奏",
+  "colorOptions": {},
+  "parts": {
+    "eyes": [
+      {
+        "id": "ey_curve_lazy",
+        "label": "曲线眼·lazy",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "white",
+          "iris"
+        ],
+        "layers": [
+          {
+            "name": "eye",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  190,
+                  250,
+                  242,
+                  298
+                ],
+                "fill": "$white",
+                "stroke": "$line",
+                "stroke_width": 3,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    216,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.35,
+                        0
+                      ],
+                      [
+                        0.75,
+                        0.6
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "smooth"
+                  }
+                }
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  270,
+                  250,
+                  322,
+                  298
+                ],
+                "fill": "$white",
+                "stroke": "$line",
+                "stroke_width": 3,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    296,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.35,
+                        0
+                      ],
+                      [
+                        0.75,
+                        0.6
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "smooth"
+                  }
+                }
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  204,
+                  258,
+                  228,
+                  290
+                ],
+                "fill": "$iris",
+                "stroke": "none",
+                "stroke_width": 1,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    216,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.35,
+                        0
+                      ],
+                      [
+                        0.75,
+                        0.6
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "smooth"
+                  }
+                },
+                "chained": [
+                  "gaze"
+                ]
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  284,
+                  258,
+                  308,
+                  290
+                ],
+                "fill": "$iris",
+                "stroke": "none",
+                "stroke_width": 1,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    296,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.35,
+                        0
+                      ],
+                      [
+                        0.75,
+                        0.6
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "smooth"
+                  }
+                },
+                "chained": [
+                  "gaze"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ey_curve_snap",
+        "label": "曲线眼·snap",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "white",
+          "iris"
+        ],
+        "layers": [
+          {
+            "name": "eye",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  190,
+                  250,
+                  242,
+                  298
+                ],
+                "fill": "$white",
+                "stroke": "$line",
+                "stroke_width": 3,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    216,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.25,
+                        0.9
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "easeOut"
+                  }
+                }
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  270,
+                  250,
+                  322,
+                  298
+                ],
+                "fill": "$white",
+                "stroke": "$line",
+                "stroke_width": 3,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    296,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.25,
+                        0.9
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "easeOut"
+                  }
+                }
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  204,
+                  258,
+                  228,
+                  290
+                ],
+                "fill": "$iris",
+                "stroke": "none",
+                "stroke_width": 1,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    216,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.25,
+                        0.9
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "easeOut"
+                  }
+                },
+                "chained": [
+                  "gaze"
+                ]
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  284,
+                  258,
+                  308,
+                  290
+                ],
+                "fill": "$iris",
+                "stroke": "none",
+                "stroke_width": 1,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    296,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.25,
+                        0.9
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "easeOut"
+                  }
+                },
+                "chained": [
+                  "gaze"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ey_curve_pulse",
+        "label": "曲线眼·pulse",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "white",
+          "iris"
+        ],
+        "layers": [
+          {
+            "name": "eye",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  190,
+                  250,
+                  242,
+                  298
+                ],
+                "fill": "$white",
+                "stroke": "$line",
+                "stroke_width": 3,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    216,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        1,
+                        0
+                      ]
+                    ],
+                    "interp": "sine"
+                  }
+                }
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  270,
+                  250,
+                  322,
+                  298
+                ],
+                "fill": "$white",
+                "stroke": "$line",
+                "stroke_width": 3,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    296,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        1,
+                        0
+                      ]
+                    ],
+                    "interp": "sine"
+                  }
+                }
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  204,
+                  258,
+                  228,
+                  290
+                ],
+                "fill": "$iris",
+                "stroke": "none",
+                "stroke_width": 1,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    216,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        1,
+                        0
+                      ]
+                    ],
+                    "interp": "sine"
+                  }
+                },
+                "chained": [
+                  "gaze"
+                ]
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  284,
+                  258,
+                  308,
+                  290
+                ],
+                "fill": "$iris",
+                "stroke": "none",
+                "stroke_width": 1,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    296,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.5,
+                        1
+                      ],
+                      [
+                        1,
+                        0
+                      ]
+                    ],
+                    "interp": "sine"
+                  }
+                },
+                "chained": [
+                  "gaze"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ey_curve_linear",
+        "label": "曲线眼·linear",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "white",
+          "iris"
+        ],
+        "layers": [
+          {
+            "name": "eye",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  190,
+                  250,
+                  242,
+                  298
+                ],
+                "fill": "$white",
+                "stroke": "$line",
+                "stroke_width": 3,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    216,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "linear"
+                  }
+                }
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  270,
+                  250,
+                  322,
+                  298
+                ],
+                "fill": "$white",
+                "stroke": "$line",
+                "stroke_width": 3,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    296,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "linear"
+                  }
+                }
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  204,
+                  258,
+                  228,
+                  290
+                ],
+                "fill": "$iris",
+                "stroke": "none",
+                "stroke_width": 1,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    216,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "linear"
+                  }
+                },
+                "chained": [
+                  "gaze"
+                ]
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  284,
+                  258,
+                  308,
+                  290
+                ],
+                "fill": "$iris",
+                "stroke": "none",
+                "stroke_width": 1,
+                "morph": {
+                  "param": "blink",
+                  "kind": "scale",
+                  "sx": [
+                    1,
+                    1
+                  ],
+                  "sy": [
+                    1,
+                    0.1
+                  ],
+                  "anchor": [
+                    296,
+                    274
+                  ],
+                  "curve": {
+                    "stops": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "interp": "linear"
+                  }
+                },
+                "chained": [
+                  "gaze"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "compatibility": []
+}

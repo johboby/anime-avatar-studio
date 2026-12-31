@@ -1,0 +1,52 @@
+{
+  "minArea": 200,
+  "regionsTotal": 55,
+  "fillableRegions": 22,
+  "noiseRegions": 33,
+  "largestRegions": [
+    {
+      "id": 0,
+      "area": 168137,
+      "color": "#ffffff"
+    },
+    {
+      "id": 49,
+      "area": 14196,
+      "color": "#ffffff"
+    },
+    {
+      "id": 16,
+      "area": 12285,
+      "color": "#f3a683"
+    },
+    {
+      "id": 17,
+      "area": 12285,
+      "color": "#f3a683"
+    },
+    {
+      "id": 18,
+      "area": 9382,
+      "color": "#eec2a4"
+    },
+    {
+      "id": 1,
+      "area": 5638,
+      "color": "#e6a77b"
+    },
+    {
+      "id": 2,
+      "area": 5587,
+      "color": "#f3a683"
+    },
+    {
+      "id": 39,
+      "area": 3152,
+      "color": "#ffffff"
+    }
+  ],
+  "未填率_固定坐标笔触(无吸附)": 0.9852,
+  "未填率_吸附到大区域的5笔": 0.1239,
+  "未填率_全部可填区域自动建议": 0.0064,
+  "越界像素": 0
+}

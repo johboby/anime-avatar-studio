@@ -1,0 +1,14 @@
+{
+  "note": "1024px×48 帧流式帧差分编码链路基准（逐帧程序化色块 + 传输 + 压缩 + 组装），不含画布真实绘制成本",
+  "canvas": 1024,
+  "frames": 48,
+  "totalMs": 1195,
+  "outputBytes": 33791,
+  "compressedBytesSum": 30556,
+  "compressedBytesPeak": 2392,
+  "rectCount": 48,
+  "maxRectArea": 36540,
+  "fullArea": 1048576,
+  "maxRectRatio": 0.0348,
+  "validation": []
+}

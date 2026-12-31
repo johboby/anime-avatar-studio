@@ -1,0 +1,23 @@
+{
+  "note": "流式全局色表：帧先无损压缩缓存，finish 时两遍解压；字节与一次性编码完全一致",
+  "canvas": 64,
+  "frames": 6,
+  "rows": [
+    {
+      "format": "gifmedian",
+      "bytes": 8829,
+      "cacheBytes": 53814,
+      "rawBytes": 98304,
+      "boxes": 256,
+      "identical": true
+    },
+    {
+      "format": "gifoctree",
+      "bytes": 6509,
+      "cacheBytes": 53814,
+      "rawBytes": 98304,
+      "boxes": 253,
+      "identical": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "note": "帧差分抖动：只在变化像素上扩散，transparent index / LCT 项数 / 变化矩形不变；画质与体积权衡由 tools/eval_delta_dither.py 用 PIL 解码评测",
+  "canvas": 128,
+  "frames": 12,
+  "baseBytes": 20561,
+  "ditherBytes": 20487,
+  "rects": 12,
+  "lctColors": 3061,
+  "rectsIdentical": true,
+  "streamIdentical": true,
+  "validation": []
+}

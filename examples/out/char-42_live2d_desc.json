@@ -1,0 +1,93 @@
+{
+  "schema": "aas.live2d-compat-desc/0.1",
+  "note": "层序/锚点/参数描述，供 Cubism Editor 人工绑定；不是 .moc3 模型数据",
+  "anchors": {
+    "headTop": [
+      256,
+      120
+    ],
+    "eyeLine": [
+      256,
+      272
+    ],
+    "eyeL": [
+      216,
+      272
+    ],
+    "eyeR": [
+      296,
+      272
+    ],
+    "browL": [
+      216,
+      238
+    ],
+    "browR": [
+      296,
+      238
+    ],
+    "mouth": [
+      256,
+      336
+    ],
+    "chin": [
+      256,
+      370
+    ],
+    "neck": [
+      256,
+      388
+    ],
+    "shoulder": [
+      256,
+      440
+    ]
+  },
+  "layerOrder": [
+    "00_back_hair_bh_twin_mass",
+    "01_outfit_of_sailor_body",
+    "02_face_fc_round_base",
+    "03_face_fc_round_blush",
+    "04_brows_br_angled_brow",
+    "05_eyes_ey_bright_eye",
+    "06_mouth_mo_smile_mouth",
+    "07_front_hair_fh_bangs_bangs"
+  ],
+  "parameters": [
+    {
+      "id": "blink",
+      "default": 0.0,
+      "kind": "slider"
+    },
+    {
+      "id": "gazeX",
+      "default": 0.0,
+      "kind": "slider"
+    },
+    {
+      "id": "gazeY",
+      "default": 0.0,
+      "kind": "slider"
+    },
+    {
+      "id": "smile",
+      "default": 0.5,
+      "kind": "slider"
+    },
+    {
+      "id": "browRaise",
+      "default": 0.0,
+      "kind": "slider"
+    },
+    {
+      "id": "headTilt",
+      "default": 0.0,
+      "kind": "slider"
+    },
+    {
+      "id": "mouthOpen",
+      "default": 0.0,
+      "kind": "slider"
+    }
+  ]
+}

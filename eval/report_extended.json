@@ -1,0 +1,83 @@
+{
+  "samples": 200,
+  "registryVersion": "0.1.0+packs-fe564083238e-0b5c0538f536-b0ced8ee8fc3",
+  "wall_seconds": 7.21,
+  "assetScale": {
+    "slots": 8,
+    "parts": 59,
+    "combinationSpace": 4133430,
+    "packs": 3,
+    "commercialBlockers": [
+      "pack_outfit_atelier: 未授权商用"
+    ]
+  },
+  "animation": {
+    "fps": 24,
+    "duration": 2.0,
+    "frameCount": 48,
+    "trackCount": 4,
+    "clipValid": true
+  },
+  "suggestion": {
+    "provider": "rule-based/v1",
+    "zeroStartGainOverRandom": 0.8326,
+    "fiveStrokeGainOverRandom": 0.0054,
+    "fiveStrokeUnfilledBefore": 0.0493,
+    "fiveStrokeUnfilledAfter": 0.0267,
+    "offProviderKeepsPipeline": true
+  },
+  "incremental": {
+    "indexPixels": 250289,
+    "regionCount": 41,
+    "pixelIdenticalToFullColorize": true
+  },
+  "metrics": {
+    "部件兼容冲突率": {
+      "value": 0.0,
+      "threshold": "<=1%",
+      "blocker": true
+    },
+    "锚点错位率(近似)": {
+      "value": 0.0,
+      "threshold": "<=0.5%",
+      "blocker": true
+    },
+    "层序完整性": {
+      "value": 1.0,
+      "threshold": "100%",
+      "blocker": true
+    },
+    "色板约束违反数": {
+      "value": 0,
+      "threshold": "0",
+      "blocker": true
+    },
+    "SVG 可解析率": {
+      "value": 1.0,
+      "threshold": "100%",
+      "blocker": true
+    },
+    "撤销成功率": {
+      "value": 1.0,
+      "threshold": "100%",
+      "blocker": true
+    },
+    "生成时延 P50/P95(ms)": [
+      0.16,
+      0.3
+    ],
+    "导出时延 P50/P95(ms)": [
+      315.73,
+      347.94
+    ],
+    "内存峰值(MB)": 45.5,
+    "线稿区域数": 41,
+    "上色未填率(12 色条)": 0.0211,
+    "上色未填率(5 色条 稀疏对照)": 0.0493,
+    "上色越界像素": 0,
+    "上色越界笔触": 0,
+    "指定颜色准确率": 1.0,
+    "ID-Cos 身份一致性": "N/A（需人脸嵌入模型，本原型不引入）",
+    "8 小时连续稳定性": "N/A（需长时压测）"
+  }
+}

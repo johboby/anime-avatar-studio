@@ -1,0 +1,16 @@
+{
+  "note": "1024px×48 帧 APNG 局部帧流式编码链路基准（与 GIF 帧差分基准同一组程序化帧），不含画布真实绘制成本，也不等于浏览器端交互耗时",
+  "canvas": 1024,
+  "frames": 48,
+  "totalMs": 1184,
+  "encodeMs": 1184,
+  "finishMs": 0,
+  "outputBytes": 33402,
+  "compressedBytesSum": 30749,
+  "compressedBytesPeak": 7739,
+  "rectCount": 48,
+  "maxRectArea": 36540,
+  "fullArea": 1048576,
+  "maxRectRatio": 0.0348,
+  "validation": []
+}

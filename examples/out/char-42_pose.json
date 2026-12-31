@@ -1,0 +1,31 @@
+{
+  "schema": "aas.pose/0.1",
+  "preset": "sleepy",
+  "strength": 0.6,
+  "interp": "smooth",
+  "from": {
+    "blink": 0.0,
+    "gazeX": 0.0,
+    "gazeY": 0.0,
+    "smile": 0.5,
+    "browRaise": 0.0,
+    "headTilt": 0.0
+  },
+  "to": {
+    "blink": 0.5184,
+    "gazeX": -0.0972,
+    "gazeY": 0.162,
+    "smile": 0.338,
+    "browRaise": 0.0,
+    "headTilt": 0.2268
+  },
+  "delta": {
+    "blink": 0.5184,
+    "gazeX": -0.0972,
+    "gazeY": 0.162,
+    "smile": -0.162,
+    "browRaise": 0.0,
+    "headTilt": 0.2268
+  },
+  "parameterCount": 6
+}

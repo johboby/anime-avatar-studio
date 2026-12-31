@@ -1,0 +1,20 @@
+{
+  "regions_total": 55,
+  "regions_filled": 12,
+  "fillable_pixels": 246886,
+  "filled_pixels": 238010,
+  "unfilled_ratio": 0.036,
+  "out_of_bounds_pixels": 0,
+  "out_of_bounds_strokes": 0,
+  "rejected_strokes": [],
+  "color_accuracy": 1.0,
+  "palette_size": 10,
+  "snapDemo": {
+    "任意点击(100,100)吸附到": 0,
+    "落在线上的点击(256,210)吸附到": 0,
+    "碎区数量": 33,
+    "第二大区域(面部/发)的相邻区域": [
+      54
+    ]
+  }
+}

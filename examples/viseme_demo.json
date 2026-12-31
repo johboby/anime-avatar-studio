@@ -1,0 +1,55 @@
+{
+  "schema": "aas.viseme/0.1",
+  "name": "演示音素轨",
+  "fps": 24,
+  "duration": 2.0,
+  "loop": true,
+  "note": "音素时间轴由外部对齐工具产生；本文件仅为格式示意，非语音识别结果",
+  "events": [
+    {
+      "t": 0.0,
+      "shape": "sil",
+      "level": 1.0
+    },
+    {
+      "t": 0.16,
+      "shape": "M",
+      "level": 0.8
+    },
+    {
+      "t": 0.32,
+      "shape": "A",
+      "level": 1.0
+    },
+    {
+      "t": 0.58,
+      "shape": "I",
+      "level": 0.9
+    },
+    {
+      "t": 0.82,
+      "shape": "O",
+      "level": 1.0
+    },
+    {
+      "t": 1.1,
+      "shape": "U",
+      "level": 0.7
+    },
+    {
+      "t": 1.34,
+      "shape": "E",
+      "level": 1.0
+    },
+    {
+      "t": 1.58,
+      "shape": "F",
+      "level": 0.8
+    },
+    {
+      "t": 1.82,
+      "shape": "sil",
+      "level": 1.0
+    }
+  ]
+}

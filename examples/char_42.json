@@ -1,0 +1,45 @@
+{
+  "schema": "aas.character/0.1",
+  "id": "char-7",
+  "seed": 7,
+  "assetVersion": "0.1.0",
+  "resolverVersion": "0.1.0",
+  "parts": {
+    "back_hair": "bh_short",
+    "outfit": "of_sailor",
+    "face": "fc_slim",
+    "brows": "br_soft",
+    "eyes": "ey_bright",
+    "mouth": "mo_cat",
+    "front_hair": "fh_bangs",
+    "accessory": "ac_none"
+  },
+  "colors": {
+    "line": "#3b3340",
+    "white": "#ffffff",
+    "highlight": "#ffffff",
+    "skin": "#eec2a4",
+    "skinShade": "#e6a77b",
+    "blush": "#ffb3bd",
+    "hair": "#2d3436",
+    "hairShade": "#1f2325",
+    "iris": "#4aa8ff",
+    "cloth": "#ffffff",
+    "clothShade": "#e6e6e6",
+    "accent": "#e84393"
+  },
+  "expression": {
+    "blink": 0.0,
+    "gazeX": 0.0,
+    "gazeY": 0.0,
+    "smile": 0.5,
+    "browRaise": 0.0,
+    "headTilt": 0.0,
+    "mouthOpen": 0.0
+  },
+  "license": {
+    "assets": "CC0-1.0（本文件及所定义图元由本项目原创，仅用于原型演示）",
+    "output": "由所用部件许可决定"
+  },
+  "parameterSnapshot": "16e925df244c3025"
+}

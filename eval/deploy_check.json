@@ -1,0 +1,126 @@
+{
+  "note": "python3 -m http.server 静态托管 + Playwright 打开 http://127.0.0.1/dist/index.html 实测；**v0.19 起实测对象为唯一发布目录 dist/**（此前误测 web/），并另开 /web/index.html 做等价性对照。同源资源请求属部署自身，不计入外部网络请求。证明工作台既可 file:// 双击使用，也可直接部署到任意静态托管，无需服务端逻辑。",
+  "generatedAt": "2026-12-31T01:24:28.434Z",
+  "origin": "http://127.0.0.1:41463",
+  "url": "http://127.0.0.1:41463/dist/index.html",
+  "loadMs": 939,
+  "status": "角色 char-42 · seed 42资产版本 0.1.0 · 快照 4668d2a3部件 8/8 · 图层 9 · 图元 31校验 PASS · 兼容冲突 0组合空间约 3,888 · 画布 512px渲染 0.7 ms · 撤销栈 0 · 上色笔触 0Worker 已启用 · 动画 停止 · 建议位 开建议来源 主线程 · 姿态预设 5 组",
+  "workerEnabled": true,
+  "externalNetworkRequests": [],
+  "zeroExternalRequests": true,
+  "sameOriginRequestCount": 14,
+  "pageErrors": [],
+  "exports": {
+    "scenarios": [
+      {
+        "name": "apngdelta1024",
+        "fmt": "apngdelta",
+        "size": 1024,
+        "ok": true,
+        "wallMs": 1986,
+        "downloadBytes": 2853080,
+        "outputDims": [
+          1024,
+          1024
+        ],
+        "message": "APNG 48 帧 · 2786KB · 1024px · 局部帧"
+      },
+      {
+        "name": "gifdelta1024",
+        "fmt": "gif",
+        "size": 1024,
+        "ok": true,
+        "wallMs": 2320,
+        "downloadBytes": 901890,
+        "outputDims": [
+          1024,
+          1024
+        ],
+        "message": "GIF 48 帧 · 881KB · 1024px · 流式帧差分"
+      },
+      {
+        "name": "gif3321024",
+        "fmt": "gif",
+        "size": 1024,
+        "ok": true,
+        "wallMs": 1359,
+        "downloadBytes": 949776,
+        "outputDims": [
+          1024,
+          1024
+        ],
+        "message": "GIF 48 帧 · 928KB · 1024px · 固定色板"
+      },
+      {
+        "name": "apngdelta512",
+        "fmt": "apngdelta",
+        "size": 512,
+        "ok": true,
+        "wallMs": 701,
+        "downloadBytes": 1286412,
+        "outputDims": [
+          512,
+          512
+        ],
+        "message": "APNG 48 帧 · 1256KB · 512px · 局部帧"
+      }
+    ],
+    "allSucceeded": true,
+    "count": 4,
+    "allFullSize": true
+  },
+  "crossEnvironment": [
+    {
+      "name": "apngdelta1024",
+      "fileMs": 2044,
+      "httpMs": 1986,
+      "ratio": 0.972,
+      "sameVolume": true
+    },
+    {
+      "name": "gifdelta1024",
+      "fileMs": 2348,
+      "httpMs": 2320,
+      "ratio": 0.988,
+      "sameVolume": true
+    },
+    {
+      "name": "gif3321024",
+      "fileMs": 1444,
+      "httpMs": 1359,
+      "ratio": 0.941,
+      "sameVolume": true
+    },
+    {
+      "name": "apngdelta512",
+      "fileMs": 697,
+      "httpMs": 701,
+      "ratio": 1.006,
+      "sameVolume": true
+    }
+  ],
+  "webVsDist": {
+    "webPath": "/web/index.html",
+    "distPath": "/dist/index.html",
+    "webBytes": 2853080,
+    "distBytes": 2853080,
+    "webOutputSize": 1024,
+    "identical": true
+  },
+  "deployment": {
+    "releaseDirectory": "dist/（唯一发布目录，由 tools/build_dist.py 生成）",
+    "requirement": "任意静态文件托管（nginx / OSS / CDN / GitHub Pages 等）或本地 file://",
+    "serverSideLogic": false,
+    "buildStep": false,
+    "runtimeDependencies": "无（Canvas 2D + 原生 JS + Blob Worker）",
+    "pythonDependencies": "仅离线 CLI / 评测工具需 Pillow + numpy",
+    "checklist": [
+      "上传 dist/ 整目录（含 index.html 与 6 个 js），保持相对路径；不要上传 web/ 或源码目录",
+      "上线前跑 python3 tools/build_dist.py 与 --check；manifest.json 可逐项复核 SHA256",
+      "无需改写 registry.js / worker_bundle.js（已内联，零 fetch）",
+      "建议托管开启 gzip/br 压缩（不影响功能）",
+      "不生成 .psd / .moc3；交付物为 PNG / SVG / GIF / APNG / 角色 JSON / 许可 BOM"
+    ]
+  },
+  "decision": "GO"
+}

@@ -1,0 +1,58 @@
+{
+  "product": "anime-avatar-studio",
+  "versionHash": "02a3abce8f043d26",
+  "note": "静态发布目录清单；逐字节复制自 web/，无构建/转译/压缩改写。index.html 的 script src 全部本地相对路径，Blob Worker 已内联。",
+  "files": [
+    {
+      "name": "index.html",
+      "bytes": 18812,
+      "sha256": "745bbcb393c00fde38ee31f709e30f43a3b53d610f43927ed6ffd6986276af0b"
+    },
+    {
+      "name": "registry.js",
+      "bytes": 15902,
+      "sha256": "3e7f3b4fcd80f6bcfbeb22edd1a209fe8ea7f687e27949e37b4fc7a24fa72ac7"
+    },
+    {
+      "name": "registry_extended.js",
+      "bytes": 52650,
+      "sha256": "6d923bf49548f5c97cc06ae2d8739b0c6a5d51ad314418dd533d4b798fb835e0"
+    },
+    {
+      "name": "packs.js",
+      "bytes": 33356,
+      "sha256": "acb828fa7cb690902e6c82b3e756ab9cc9500d7fe13e414df6b92cf17f0cc8a3"
+    },
+    {
+      "name": "engine.js",
+      "bytes": 102051,
+      "sha256": "198f784954b707c6990f96dcbd0359ecfcc0d11e5c9a85b99c32587394136a0c"
+    },
+    {
+      "name": "worker_bundle.js",
+      "bytes": 132589,
+      "sha256": "29fe86ba2f1882517fc145ed497b6dd959f2aec8f1d6f6051c3c1c637af97aa5"
+    },
+    {
+      "name": "app.js",
+      "bytes": 43809,
+      "sha256": "2fcca013fa35b6068c05ab18006568aaa13d2c19e4b76869df08d457d56df015"
+    }
+  ],
+  "fileCount": 7,
+  "totalBytes": 399169,
+  "deployment": {
+    "requirement": "任意静态文件托管（nginx / 对象存储 / CDN / Pages）或本地 file://",
+    "serverSideLogic": false,
+    "buildStep": false,
+    "runtimeDependencies": "无（Canvas 2D + 原生 JS + Blob Worker）",
+    "pythonDependencies": "前端运行不需要；仅离线 CLI / 评测工具需 Pillow + numpy",
+    "upload": "上传 dist/ 内全部文件到站点根目录或任意子目录，保持相对路径",
+    "entry": "index.html"
+  },
+  "boundaries": [
+    "不生成 .psd / .moc3 专有二进制",
+    "导出物：PNG / 分层 SVG / GIF / APNG / 角色 JSON / 许可 BOM",
+    "零网络请求、零神经网络、零云端推理"
+  ]
+}

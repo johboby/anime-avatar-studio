@@ -1,0 +1,717 @@
+{
+  "schema": "aas.pack/0.1",
+  "id": "pack_mesh_studio",
+  "name": "网格变形工作室",
+  "version": "1.0.0",
+  "creator": "AAS 程序化生成器",
+  "licenseSpdx": "CC0-1.0",
+  "usage": {
+    "personal": true,
+    "commercial": true,
+    "derivative": true,
+    "redistribution": true
+  },
+  "description": "三角网格 + 顶点权重驱动的 deformer 演示（线性 blendshape 最小内核）",
+  "colorOptions": {},
+  "parts": {
+    "mouth": [
+      {
+        "id": "mo_mesh_soft",
+        "label": "网格嘴·soft",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "skin",
+          "skinShade"
+        ],
+        "layers": [
+          {
+            "name": "mesh",
+            "mesh": {
+              "vertices": [
+                [
+                  216,
+                  318
+                ],
+                [
+                  240,
+                  318
+                ],
+                [
+                  272,
+                  318
+                ],
+                [
+                  296,
+                  318
+                ],
+                [
+                  216,
+                  336
+                ],
+                [
+                  240,
+                  336
+                ],
+                [
+                  272,
+                  336
+                ],
+                [
+                  296,
+                  336
+                ],
+                [
+                  216,
+                  354
+                ],
+                [
+                  240,
+                  354
+                ],
+                [
+                  272,
+                  354
+                ],
+                [
+                  296,
+                  354
+                ]
+              ],
+              "weights": [
+                [
+                  {
+                    "param": "smile",
+                    "dx": -5.3999999999999995,
+                    "dy": -4.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": -1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": -2.4
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -1.7999999999999998,
+                    "dy": 2.220446049250313e-16
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": -1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": -2.4
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 1.7999999999999998,
+                    "dy": 2.220446049250313e-16
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": -1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": -2.4
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 5.3999999999999995,
+                    "dy": -4.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": -1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": -2.4
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -5.3999999999999995,
+                    "dy": -6.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 0.0,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -1.7999999999999998,
+                    "dy": -1.9999999999999998
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 0.0,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 1.7999999999999998,
+                    "dy": -1.9999999999999998
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 0.0,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 5.3999999999999995,
+                    "dy": -6.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 0.0,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -5.3999999999999995,
+                    "dy": -8.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -1.7999999999999998,
+                    "dy": -4.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 1.7999999999999998,
+                    "dy": -4.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 5.3999999999999995,
+                    "dy": -8.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ]
+              ],
+              "triangles": [
+                [
+                  0,
+                  1,
+                  4,
+                  "$skinShade"
+                ],
+                [
+                  1,
+                  5,
+                  4,
+                  "$skinShade"
+                ],
+                [
+                  1,
+                  2,
+                  5,
+                  "$skin"
+                ],
+                [
+                  2,
+                  6,
+                  5,
+                  "$skin"
+                ],
+                [
+                  2,
+                  3,
+                  6,
+                  "$skinShade"
+                ],
+                [
+                  3,
+                  7,
+                  6,
+                  "$skinShade"
+                ],
+                [
+                  4,
+                  5,
+                  8,
+                  "$skin"
+                ],
+                [
+                  5,
+                  9,
+                  8,
+                  "$skin"
+                ],
+                [
+                  5,
+                  6,
+                  9,
+                  "$skinShade"
+                ],
+                [
+                  6,
+                  10,
+                  9,
+                  "$skinShade"
+                ],
+                [
+                  6,
+                  7,
+                  10,
+                  "$skin"
+                ],
+                [
+                  7,
+                  11,
+                  10,
+                  "$skin"
+                ]
+              ],
+              "opacity": 1.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "mo_mesh_wide",
+        "label": "网格嘴·wide",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "skin",
+          "skinShade"
+        ],
+        "layers": [
+          {
+            "name": "mesh",
+            "mesh": {
+              "vertices": [
+                [
+                  216,
+                  318
+                ],
+                [
+                  240,
+                  318
+                ],
+                [
+                  272,
+                  318
+                ],
+                [
+                  296,
+                  318
+                ],
+                [
+                  216,
+                  336
+                ],
+                [
+                  240,
+                  336
+                ],
+                [
+                  272,
+                  336
+                ],
+                [
+                  296,
+                  336
+                ],
+                [
+                  216,
+                  354
+                ],
+                [
+                  240,
+                  354
+                ],
+                [
+                  272,
+                  354
+                ],
+                [
+                  296,
+                  354
+                ]
+              ],
+              "weights": [
+                [
+                  {
+                    "param": "smile",
+                    "dx": -12.6,
+                    "dy": -12.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": -1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": -5.6
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -4.199999999999999,
+                    "dy": -2.666666666666666
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": -1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": -5.6
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 4.199999999999999,
+                    "dy": -2.666666666666666
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": -1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": -5.6
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 12.6,
+                    "dy": -12.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": -1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": -5.6
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -12.6,
+                    "dy": -14.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 0.0,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -4.199999999999999,
+                    "dy": -4.666666666666666
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 0.0,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 4.199999999999999,
+                    "dy": -4.666666666666666
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 0.0,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 12.6,
+                    "dy": -14.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 0.0,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -12.6,
+                    "dy": -16.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": -4.199999999999999,
+                    "dy": -6.666666666666666
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 4.199999999999999,
+                    "dy": -6.666666666666666
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ],
+                [
+                  {
+                    "param": "smile",
+                    "dx": 12.6,
+                    "dy": -16.0
+                  },
+                  {
+                    "param": "headTilt",
+                    "dx": 1.08,
+                    "dy": 0
+                  },
+                  {
+                    "param": "browRaise",
+                    "dx": 0,
+                    "dy": 0
+                  }
+                ]
+              ],
+              "triangles": [
+                [
+                  0,
+                  1,
+                  4,
+                  "$skinShade"
+                ],
+                [
+                  1,
+                  5,
+                  4,
+                  "$skinShade"
+                ],
+                [
+                  1,
+                  2,
+                  5,
+                  "$skin"
+                ],
+                [
+                  2,
+                  6,
+                  5,
+                  "$skin"
+                ],
+                [
+                  2,
+                  3,
+                  6,
+                  "$skinShade"
+                ],
+                [
+                  3,
+                  7,
+                  6,
+                  "$skinShade"
+                ],
+                [
+                  4,
+                  5,
+                  8,
+                  "$skin"
+                ],
+                [
+                  5,
+                  9,
+                  8,
+                  "$skin"
+                ],
+                [
+                  5,
+                  6,
+                  9,
+                  "$skinShade"
+                ],
+                [
+                  6,
+                  10,
+                  9,
+                  "$skinShade"
+                ],
+                [
+                  6,
+                  7,
+                  10,
+                  "$skin"
+                ],
+                [
+                  7,
+                  11,
+                  10,
+                  "$skin"
+                ]
+              ],
+              "opacity": 1.0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "compatibility": []
+}

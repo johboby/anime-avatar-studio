@@ -1,0 +1,1624 @@
+{
+  "schema": "aas.pack/0.1",
+  "id": "pack_hair_lab",
+  "name": "发型实验室",
+  "version": "1.0.0",
+  "creator": "AAS 程序化生成器",
+  "licenseSpdx": "CC0-1.0",
+  "usage": {
+    "personal": true,
+    "commercial": true,
+    "derivative": true,
+    "redistribution": true
+  },
+  "description": "参数化发束、分缝与呆毛生成的发型部件，CC0 无需署名",
+  "colorOptions": {
+    "hair": [
+      "#00b894",
+      "#e84118",
+      "#fbc531"
+    ]
+  },
+  "parts": {
+    "front_hair": [
+      {
+        "id": "fh_lab0",
+        "label": "刘海变体0",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade"
+        ],
+        "layers": [
+          {
+            "name": "bangs",
+            "shapes": [
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    326,
+                    150
+                  ],
+                  [
+                    336,
+                    196
+                  ],
+                  [
+                    322,
+                    238
+                  ],
+                  [
+                    278,
+                    220
+                  ],
+                  [
+                    234,
+                    222
+                  ],
+                  [
+                    190,
+                    204
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    256,
+                    210
+                  ],
+                  [
+                    190,
+                    204
+                  ],
+                  [
+                    234,
+                    222
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.28,
+                "fill": "$hairShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    190
+                  ],
+                  [
+                    190,
+                    286
+                  ],
+                  [
+                    202,
+                    286
+                  ],
+                  [
+                    196,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    316,
+                    190
+                  ],
+                  [
+                    310,
+                    286
+                  ],
+                  [
+                    322,
+                    286
+                  ],
+                  [
+                    336,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fh_lab1",
+        "label": "刘海变体1",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade"
+        ],
+        "layers": [
+          {
+            "name": "bangs",
+            "shapes": [
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    326,
+                    150
+                  ],
+                  [
+                    336,
+                    196
+                  ],
+                  [
+                    322,
+                    216
+                  ],
+                  [
+                    289,
+                    234
+                  ],
+                  [
+                    256,
+                    216
+                  ],
+                  [
+                    223,
+                    226
+                  ],
+                  [
+                    190,
+                    208
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    256,
+                    210
+                  ],
+                  [
+                    190,
+                    208
+                  ],
+                  [
+                    223,
+                    226
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.28,
+                "fill": "$hairShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    190
+                  ],
+                  [
+                    190,
+                    306
+                  ],
+                  [
+                    202,
+                    306
+                  ],
+                  [
+                    196,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    316,
+                    190
+                  ],
+                  [
+                    310,
+                    306
+                  ],
+                  [
+                    322,
+                    306
+                  ],
+                  [
+                    336,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fh_lab2",
+        "label": "刘海变体2",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade"
+        ],
+        "layers": [
+          {
+            "name": "bangs",
+            "shapes": [
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    326,
+                    150
+                  ],
+                  [
+                    336,
+                    196
+                  ],
+                  [
+                    322,
+                    230
+                  ],
+                  [
+                    296,
+                    212
+                  ],
+                  [
+                    269,
+                    230
+                  ],
+                  [
+                    243,
+                    212
+                  ],
+                  [
+                    216,
+                    230
+                  ],
+                  [
+                    190,
+                    212
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    256,
+                    210
+                  ],
+                  [
+                    190,
+                    212
+                  ],
+                  [
+                    216,
+                    230
+                  ],
+                  [
+                    243,
+                    212
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.28,
+                "fill": "$hairShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    190
+                  ],
+                  [
+                    190,
+                    326
+                  ],
+                  [
+                    202,
+                    326
+                  ],
+                  [
+                    196,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    316,
+                    190
+                  ],
+                  [
+                    310,
+                    326
+                  ],
+                  [
+                    322,
+                    326
+                  ],
+                  [
+                    336,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fh_lab3",
+        "label": "刘海变体3",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade"
+        ],
+        "layers": [
+          {
+            "name": "bangs",
+            "shapes": [
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    326,
+                    150
+                  ],
+                  [
+                    336,
+                    196
+                  ],
+                  [
+                    322,
+                    226
+                  ],
+                  [
+                    278,
+                    208
+                  ],
+                  [
+                    234,
+                    234
+                  ],
+                  [
+                    190,
+                    216
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    256,
+                    210
+                  ],
+                  [
+                    190,
+                    216
+                  ],
+                  [
+                    234,
+                    234
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.28,
+                "fill": "$hairShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    190
+                  ],
+                  [
+                    190,
+                    286
+                  ],
+                  [
+                    202,
+                    286
+                  ],
+                  [
+                    196,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    316,
+                    190
+                  ],
+                  [
+                    310,
+                    286
+                  ],
+                  [
+                    322,
+                    286
+                  ],
+                  [
+                    336,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fh_lab4",
+        "label": "刘海变体4",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade"
+        ],
+        "layers": [
+          {
+            "name": "bangs",
+            "shapes": [
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    326,
+                    150
+                  ],
+                  [
+                    336,
+                    196
+                  ],
+                  [
+                    322,
+                    220
+                  ],
+                  [
+                    289,
+                    238
+                  ],
+                  [
+                    256,
+                    220
+                  ],
+                  [
+                    223,
+                    222
+                  ],
+                  [
+                    190,
+                    204
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    256,
+                    210
+                  ],
+                  [
+                    190,
+                    204
+                  ],
+                  [
+                    223,
+                    222
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.28,
+                "fill": "$hairShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    190
+                  ],
+                  [
+                    190,
+                    306
+                  ],
+                  [
+                    202,
+                    306
+                  ],
+                  [
+                    196,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    316,
+                    190
+                  ],
+                  [
+                    310,
+                    306
+                  ],
+                  [
+                    322,
+                    306
+                  ],
+                  [
+                    336,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fh_lab5",
+        "label": "刘海变体5·呆毛",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade"
+        ],
+        "layers": [
+          {
+            "name": "bangs",
+            "shapes": [
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    326,
+                    150
+                  ],
+                  [
+                    336,
+                    196
+                  ],
+                  [
+                    322,
+                    234
+                  ],
+                  [
+                    296,
+                    216
+                  ],
+                  [
+                    269,
+                    234
+                  ],
+                  [
+                    243,
+                    208
+                  ],
+                  [
+                    216,
+                    226
+                  ],
+                  [
+                    190,
+                    208
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    196
+                  ],
+                  [
+                    186,
+                    150
+                  ],
+                  [
+                    256,
+                    124
+                  ],
+                  [
+                    256,
+                    210
+                  ],
+                  [
+                    190,
+                    208
+                  ],
+                  [
+                    216,
+                    226
+                  ],
+                  [
+                    243,
+                    208
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.28,
+                "fill": "$hairShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    176,
+                    190
+                  ],
+                  [
+                    190,
+                    326
+                  ],
+                  [
+                    202,
+                    326
+                  ],
+                  [
+                    196,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    316,
+                    190
+                  ],
+                  [
+                    310,
+                    326
+                  ],
+                  [
+                    322,
+                    326
+                  ],
+                  [
+                    336,
+                    190
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    256,
+                    126
+                  ],
+                  [
+                    258,
+                    92
+                  ],
+                  [
+                    299,
+                    78
+                  ],
+                  [
+                    292,
+                    96
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 6
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back_hair": [
+      {
+        "id": "bh_lab0",
+        "label": "后发变体0",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "mass",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  169.6,
+                  140,
+                  342.4,
+                  350
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    169.6,
+                    300
+                  ],
+                  [
+                    187.6,
+                    350
+                  ],
+                  [
+                    211.0,
+                    350
+                  ],
+                  [
+                    193.0,
+                    300
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.5,
+                "fill": "$hairShade"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bh_lab1",
+        "label": "后发变体1",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "mass",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  161.92000000000002,
+                  140,
+                  350.08,
+                  380
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    161.92000000000002,
+                    300
+                  ],
+                  [
+                    181.51999999999998,
+                    380
+                  ],
+                  [
+                    207.0,
+                    380
+                  ],
+                  [
+                    187.4,
+                    300
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.5,
+                "fill": "$hairShade"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bh_lab2",
+        "label": "后发变体2·双马尾",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "mass",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  154.24,
+                  140,
+                  357.76,
+                  410
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  116,
+                  186,
+                  186,
+                  452
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  326,
+                  186,
+                  396,
+                  452
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "rect",
+                "bbox": [
+                  126,
+                  190,
+                  176,
+                  214
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              },
+              {
+                "type": "rect",
+                "bbox": [
+                  336,
+                  190,
+                  386,
+                  214
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bh_lab3",
+        "label": "后发变体3",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "mass",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  169.6,
+                  140,
+                  342.4,
+                  350
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    169.6,
+                    300
+                  ],
+                  [
+                    187.6,
+                    350
+                  ],
+                  [
+                    211.0,
+                    350
+                  ],
+                  [
+                    193.0,
+                    300
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.5,
+                "fill": "$hairShade"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bh_lab4",
+        "label": "后发变体4",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "mass",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  161.92000000000002,
+                  140,
+                  350.08,
+                  380
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    161.92000000000002,
+                    300
+                  ],
+                  [
+                    181.51999999999998,
+                    380
+                  ],
+                  [
+                    207.0,
+                    380
+                  ],
+                  [
+                    187.4,
+                    300
+                  ]
+                ],
+                "stroke": "none",
+                "stroke_width": 1,
+                "opacity": 0.5,
+                "fill": "$hairShade"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bh_lab5",
+        "label": "后发变体5·双马尾",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "hair",
+          "hairShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "mass",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  154.24,
+                  140,
+                  357.76,
+                  410
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  116,
+                  186,
+                  186,
+                  452
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  326,
+                  186,
+                  396,
+                  452
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$hair"
+              },
+              {
+                "type": "rect",
+                "bbox": [
+                  126,
+                  190,
+                  176,
+                  214
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              },
+              {
+                "type": "rect",
+                "bbox": [
+                  336,
+                  190,
+                  386,
+                  214
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "accessory": [
+      {
+        "id": "ac_lab0",
+        "label": "发饰变体0",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "acc",
+            "shapes": [
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    312,
+                    156
+                  ],
+                  [
+                    336,
+                    162
+                  ],
+                  [
+                    324,
+                    180
+                  ],
+                  [
+                    300,
+                    174
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    320,
+                    170
+                  ],
+                  [
+                    342,
+                    188
+                  ],
+                  [
+                    332,
+                    196
+                  ],
+                  [
+                    312,
+                    178
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ac_lab1",
+        "label": "发饰变体1",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "acc",
+            "shapes": [
+              {
+                "type": "rect",
+                "bbox": [
+                  306,
+                  158,
+                  350,
+                  174
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    312,
+                    166
+                  ],
+                  [
+                    344,
+                    166
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ac_lab2",
+        "label": "发饰变体2",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "acc",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  300,
+                  150,
+                  340,
+                  190
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    320,
+                    150
+                  ],
+                  [
+                    320,
+                    122
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ac_lab3",
+        "label": "发饰变体3",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "acc",
+            "shapes": [
+              {
+                "type": "ellipse",
+                "bbox": [
+                  300,
+                  150,
+                  340,
+                  190
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    320,
+                    150
+                  ],
+                  [
+                    320,
+                    122
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ac_lab4",
+        "label": "发饰变体4",
+        "licenseSpdx": "CC0-1.0",
+        "license": "CC0-1.0",
+        "colorSlots": [
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "acc",
+            "shapes": [
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    312,
+                    156
+                  ],
+                  [
+                    336,
+                    162
+                  ],
+                  [
+                    324,
+                    180
+                  ],
+                  [
+                    300,
+                    174
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    320,
+                    170
+                  ],
+                  [
+                    342,
+                    188
+                  ],
+                  [
+                    332,
+                    196
+                  ],
+                  [
+                    312,
+                    178
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "compatibility": [
+    {
+      "id": "P2-R1",
+      "when": {
+        "front_hair": "fh_lab5"
+      },
+      "reject": [
+        {
+          "slot": "accessory",
+          "part": "ac_lab0"
+        }
+      ],
+      "reason": "呆毛变体与发夹变体占位冲突"
+    }
+  ]
+}

@@ -1,0 +1,1084 @@
+{
+  "schema": "aas.pack/0.1",
+  "id": "pack_outfit_atelier",
+  "name": "服装工坊（非商用示例）",
+  "version": "0.9.0",
+  "creator": "示例创作者",
+  "licenseSpdx": "CC-BY-NC-4.0",
+  "usage": {
+    "personal": true,
+    "commercial": false,
+    "derivative": false,
+    "redistribution": false
+  },
+  "description": "演示授权闸门：仅个人使用、禁止商用与改作，导出时列为 blocker",
+  "colorOptions": {},
+  "parts": {
+    "outfit": [
+      {
+        "id": "of_lab0",
+        "label": "服装变体0·水手领",
+        "licenseSpdx": "CC-BY-NC-4.0",
+        "license": "CC-BY-NC-4.0",
+        "colorSlots": [
+          "skin",
+          "cloth",
+          "clothShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "body",
+            "shapes": [
+              {
+                "type": "rect",
+                "bbox": [
+                  238,
+                  348,
+                  274,
+                  406
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$skin"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    512
+                  ],
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    196,
+                    410
+                  ],
+                  [
+                    238,
+                    396
+                  ],
+                  [
+                    274,
+                    396
+                  ],
+                  [
+                    316,
+                    410
+                  ],
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$cloth"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    196,
+                    410
+                  ],
+                  [
+                    238,
+                    396
+                  ],
+                  [
+                    256,
+                    442
+                  ],
+                  [
+                    274,
+                    396
+                  ],
+                  [
+                    316,
+                    410
+                  ],
+                  [
+                    256,
+                    462
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    232,
+                    402
+                  ],
+                  [
+                    280,
+                    402
+                  ],
+                  [
+                    270,
+                    452
+                  ],
+                  [
+                    242,
+                    452
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "of_lab1",
+        "label": "服装变体1·V领",
+        "licenseSpdx": "CC-BY-NC-4.0",
+        "license": "CC-BY-NC-4.0",
+        "colorSlots": [
+          "skin",
+          "cloth",
+          "clothShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "body",
+            "shapes": [
+              {
+                "type": "rect",
+                "bbox": [
+                  238,
+                  348,
+                  274,
+                  406
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$skin"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    512
+                  ],
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    196,
+                    410
+                  ],
+                  [
+                    238,
+                    396
+                  ],
+                  [
+                    274,
+                    396
+                  ],
+                  [
+                    316,
+                    410
+                  ],
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$cloth"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    226,
+                    400
+                  ],
+                  [
+                    256,
+                    456
+                  ],
+                  [
+                    286,
+                    400
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    238,
+                    402
+                  ],
+                  [
+                    256,
+                    440
+                  ],
+                  [
+                    274,
+                    402
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 4
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    176,
+                    466
+                  ],
+                  [
+                    184,
+                    512
+                  ],
+                  [
+                    146,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    336,
+                    466
+                  ],
+                  [
+                    328,
+                    512
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    470
+                  ],
+                  [
+                    360,
+                    470
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    486
+                  ],
+                  [
+                    360,
+                    486
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    502
+                  ],
+                  [
+                    360,
+                    502
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              },
+              {
+                "type": "rect",
+                "bbox": [
+                  150,
+                  462,
+                  362,
+                  478
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "of_lab2",
+        "label": "服装变体2·圆领",
+        "licenseSpdx": "CC-BY-NC-4.0",
+        "license": "CC-BY-NC-4.0",
+        "colorSlots": [
+          "skin",
+          "cloth",
+          "clothShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "body",
+            "shapes": [
+              {
+                "type": "rect",
+                "bbox": [
+                  238,
+                  348,
+                  274,
+                  406
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$skin"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    512
+                  ],
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    196,
+                    410
+                  ],
+                  [
+                    238,
+                    396
+                  ],
+                  [
+                    274,
+                    396
+                  ],
+                  [
+                    316,
+                    410
+                  ],
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$cloth"
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  206,
+                  392,
+                  306,
+                  440
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    226,
+                    402
+                  ],
+                  [
+                    286,
+                    402
+                  ],
+                  [
+                    256,
+                    448
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$cloth"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    176,
+                    466
+                  ],
+                  [
+                    184,
+                    512
+                  ],
+                  [
+                    146,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    336,
+                    466
+                  ],
+                  [
+                    328,
+                    512
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "of_lab3",
+        "label": "服装变体3·水手领",
+        "licenseSpdx": "CC-BY-NC-4.0",
+        "license": "CC-BY-NC-4.0",
+        "colorSlots": [
+          "skin",
+          "cloth",
+          "clothShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "body",
+            "shapes": [
+              {
+                "type": "rect",
+                "bbox": [
+                  238,
+                  348,
+                  274,
+                  406
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$skin"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    512
+                  ],
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    196,
+                    410
+                  ],
+                  [
+                    238,
+                    396
+                  ],
+                  [
+                    274,
+                    396
+                  ],
+                  [
+                    316,
+                    410
+                  ],
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$cloth"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    196,
+                    410
+                  ],
+                  [
+                    238,
+                    396
+                  ],
+                  [
+                    256,
+                    442
+                  ],
+                  [
+                    274,
+                    396
+                  ],
+                  [
+                    316,
+                    410
+                  ],
+                  [
+                    256,
+                    462
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    232,
+                    402
+                  ],
+                  [
+                    280,
+                    402
+                  ],
+                  [
+                    270,
+                    452
+                  ],
+                  [
+                    242,
+                    452
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    470
+                  ],
+                  [
+                    360,
+                    470
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    486
+                  ],
+                  [
+                    360,
+                    486
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    502
+                  ],
+                  [
+                    360,
+                    502
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "of_lab4",
+        "label": "服装变体4·V领",
+        "licenseSpdx": "CC-BY-NC-4.0",
+        "license": "CC-BY-NC-4.0",
+        "colorSlots": [
+          "skin",
+          "cloth",
+          "clothShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "body",
+            "shapes": [
+              {
+                "type": "rect",
+                "bbox": [
+                  238,
+                  348,
+                  274,
+                  406
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$skin"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    512
+                  ],
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    196,
+                    410
+                  ],
+                  [
+                    238,
+                    396
+                  ],
+                  [
+                    274,
+                    396
+                  ],
+                  [
+                    316,
+                    410
+                  ],
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$cloth"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    226,
+                    400
+                  ],
+                  [
+                    256,
+                    456
+                  ],
+                  [
+                    286,
+                    400
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    238,
+                    402
+                  ],
+                  [
+                    256,
+                    440
+                  ],
+                  [
+                    274,
+                    402
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 4
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    176,
+                    466
+                  ],
+                  [
+                    184,
+                    512
+                  ],
+                  [
+                    146,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    336,
+                    466
+                  ],
+                  [
+                    328,
+                    512
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "rect",
+                "bbox": [
+                  150,
+                  462,
+                  362,
+                  478
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$accent"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "of_lab5",
+        "label": "服装变体5·圆领",
+        "licenseSpdx": "CC-BY-NC-4.0",
+        "license": "CC-BY-NC-4.0",
+        "colorSlots": [
+          "skin",
+          "cloth",
+          "clothShade",
+          "accent"
+        ],
+        "layers": [
+          {
+            "name": "body",
+            "shapes": [
+              {
+                "type": "rect",
+                "bbox": [
+                  238,
+                  348,
+                  274,
+                  406
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$skin"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    512
+                  ],
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    196,
+                    410
+                  ],
+                  [
+                    238,
+                    396
+                  ],
+                  [
+                    274,
+                    396
+                  ],
+                  [
+                    316,
+                    410
+                  ],
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 3,
+                "opacity": 1.0,
+                "fill": "$cloth"
+              },
+              {
+                "type": "ellipse",
+                "bbox": [
+                  206,
+                  392,
+                  306,
+                  440
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    226,
+                    402
+                  ],
+                  [
+                    286,
+                    402
+                  ],
+                  [
+                    256,
+                    448
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$cloth"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    146,
+                    458
+                  ],
+                  [
+                    176,
+                    466
+                  ],
+                  [
+                    184,
+                    512
+                  ],
+                  [
+                    146,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polygon",
+                "points": [
+                  [
+                    366,
+                    458
+                  ],
+                  [
+                    336,
+                    466
+                  ],
+                  [
+                    328,
+                    512
+                  ],
+                  [
+                    366,
+                    512
+                  ]
+                ],
+                "stroke": "$line",
+                "stroke_width": 2,
+                "opacity": 1.0,
+                "fill": "$clothShade"
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    470
+                  ],
+                  [
+                    360,
+                    470
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    486
+                  ],
+                  [
+                    360,
+                    486
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              },
+              {
+                "type": "polyline",
+                "points": [
+                  [
+                    152,
+                    502
+                  ],
+                  [
+                    360,
+                    502
+                  ]
+                ],
+                "stroke": "$accent",
+                "stroke_width": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "compatibility": []
+}

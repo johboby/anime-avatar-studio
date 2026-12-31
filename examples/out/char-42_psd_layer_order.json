@@ -1,0 +1,65 @@
+{
+  "schema": "aas.psd-layer-order/0.1",
+  "canvas": {
+    "width": 512,
+    "height": 512
+  },
+  "layers": [
+    {
+      "name": "00_back_hair_bh_twin_mass",
+      "order": 0,
+      "opacity": 1.0,
+      "visible": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "01_outfit_of_sailor_body",
+      "order": 1,
+      "opacity": 1.0,
+      "visible": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "02_face_fc_round_base",
+      "order": 2,
+      "opacity": 1.0,
+      "visible": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "03_face_fc_round_blush",
+      "order": 3,
+      "opacity": 1.0,
+      "visible": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "04_brows_br_angled_brow",
+      "order": 4,
+      "opacity": 1.0,
+      "visible": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "05_eyes_ey_bright_eye",
+      "order": 5,
+      "opacity": 1.0,
+      "visible": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "06_mouth_mo_smile_mouth",
+      "order": 6,
+      "opacity": 1.0,
+      "visible": true,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "07_front_hair_fh_bangs_bangs",
+      "order": 7,
+      "opacity": 1.0,
+      "visible": true,
+      "license": "CC0-1.0"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "aas.animation/0.1",
+  "id": "clip_idle",
+  "name": "待机循环",
+  "fps": 24,
+  "duration": 2.0,
+  "loop": true,
+  "tracks": {
+    "blink": [
+      {
+        "t": 0.0,
+        "v": 0.0,
+        "easing": "linear"
+      },
+      {
+        "t": 0.8,
+        "v": 0.0,
+        "easing": "linear"
+      },
+      {
+        "t": 0.88,
+        "v": 1.0,
+        "easing": "easeOut"
+      },
+      {
+        "t": 0.98,
+        "v": 0.0,
+        "easing": "easeIn"
+      },
+      {
+        "t": 2.0,
+        "v": 0.0,
+        "easing": "linear"
+      }
+    ],
+    "headTilt": [
+      {
+        "t": 0.0,
+        "v": -0.18,
+        "easing": "sine"
+      },
+      {
+        "t": 1.0,
+        "v": 0.18,
+        "easing": "sine"
+      },
+      {
+        "t": 2.0,
+        "v": -0.18,
+        "easing": "sine"
+      }
+    ],
+    "gazeX": [
+      {
+        "t": 0.0,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.7,
+        "v": 0.35,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.4,
+        "v": -0.25,
+        "easing": "smooth"
+      },
+      {
+        "t": 2.0,
+        "v": 0.0,
+        "easing": "smooth"
+      }
+    ],
+    "smile": [
+      {
+        "t": 0.0,
+        "v": 0.45,
+        "easing": "sine"
+      },
+      {
+        "t": 1.0,
+        "v": 0.72,
+        "easing": "sine"
+      },
+      {
+        "t": 2.0,
+        "v": 0.45,
+        "easing": "sine"
+      }
+    ]
+  }
+}

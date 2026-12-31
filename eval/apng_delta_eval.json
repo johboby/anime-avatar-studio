@@ -1,0 +1,49 @@
+{
+  "note": "fcTL 局部帧（PNG 第三版 11.3.6）；流式与一次性字节一致，PIL 逐帧等价由 Python 测试覆盖",
+  "canvas": 64,
+  "frames": 6,
+  "fullBytes": 1294,
+  "deltaBytes": 703,
+  "reduction": 45.7,
+  "rects": [
+    [
+      0,
+      0,
+      64,
+      64
+    ],
+    [
+      10,
+      20,
+      14,
+      20
+    ],
+    [
+      14,
+      20,
+      14,
+      20
+    ],
+    [
+      18,
+      20,
+      14,
+      20
+    ],
+    [
+      22,
+      20,
+      14,
+      20
+    ],
+    [
+      26,
+      20,
+      14,
+      20
+    ]
+  ],
+  "compressedBytes": 318,
+  "streamIdentical": true,
+  "validation": []
+}

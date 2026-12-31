@@ -1,0 +1,19 @@
+{
+  "note": "变体间 dHash 汉明距离（8×8 感知哈希，非人脸嵌入）。与 identity.json 的跨角色均值对照：若变体间距离明显更小，说明 seed 变体提升的是选择效率而非画风/身份跨度。",
+  "base": 4242,
+  "n": 8,
+  "pairCount": 28,
+  "variantMean": 10.0,
+  "variantMin": 2,
+  "variantMax": 16,
+  "nearDuplicatePairs": 0,
+  "crossRoleMeanBaseline": 12.23,
+  "sheet": {
+    "width": 512,
+    "height": 256,
+    "cell": 128,
+    "cols": 4,
+    "rows": 2,
+    "bytes": 59723
+  }
+}

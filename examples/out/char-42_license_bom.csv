@@ -1,0 +1,9 @@
+﻿条目ID,名称,版本,来源URL,代码许可SPDX,权重许可,数据许可,许可文本本地留存路径与取得日期,是否含再分发限制,是否含copyleft及链路位置,是否要求署名及署名文案,商用是否允许,是否需签约及合同编号,训练数据来源与授权凭证,生成的派生资产许可归属,审查人,审查日期,复核周期
+REG,anime-avatar-studio 示例部件库,0.1.0,/data/workspace/anime-avatar-studio/assets/registry.json,CC0-1.0,不适用（无神经网络权重）,原创图元，无训练数据,compliance/snapshots/；2026-12-30,否,否,否,是,否,不适用,由所用部件许可决定,自动生成,2026-12-30,季度
+PART-01,双马尾（bh_twin）,0.1.0#900037666606,assets/registry.json#back_hair/bh_twin,CC0-1.0,不适用,"图元原创；色槽 hair,hairShade；包 base",compliance/snapshots/；2026-12-30,否,否,否,是,否,不适用,可加工,自动生成,2026-12-30,季度
+PART-02,水手服（of_sailor）,0.1.0#7158b807561d,assets/registry.json#outfit/of_sailor,CC0-1.0,不适用,"图元原创；色槽 skin,skinShade,cloth,clothShade,accent；包 base",compliance/snapshots/；2026-12-30,否,否,否,是,否,不适用,可加工,自动生成,2026-12-30,季度
+PART-03,圆脸（fc_round）,0.1.0#d7e451f09f6c,assets/registry.json#face/fc_round,CC0-1.0,不适用,"图元原创；色槽 skin,skinShade,blush；包 base",compliance/snapshots/；2026-12-30,否,否,否,是,否,不适用,可加工,自动生成,2026-12-30,季度
+PART-04,英气眉（br_angled）,0.1.0#c400d9345b96,assets/registry.json#brows/br_angled,CC0-1.0,不适用,图元原创；色槽 无；包 base,compliance/snapshots/；2026-12-30,否,否,否,是,否,不适用,可加工,自动生成,2026-12-30,季度
+PART-05,元气眼（ey_bright）,0.1.0#adb14e4a7478,assets/registry.json#eyes/ey_bright,CC0-1.0,不适用,"图元原创；色槽 iris,line；包 base",compliance/snapshots/；2026-12-30,否,否,否,是,否,不适用,可加工,自动生成,2026-12-30,季度
+PART-06,微笑（mo_smile）,0.1.0#2d8d3d42754d,assets/registry.json#mouth/mo_smile,CC0-1.0,不适用,图元原创；色槽 无；包 base,compliance/snapshots/；2026-12-30,否,否,否,是,否,不适用,可加工,自动生成,2026-12-30,季度
+PART-07,齐刘海（fh_bangs）,0.1.0#273d2d842f72,assets/registry.json#front_hair/fh_bangs,CC0-1.0,不适用,"图元原创；色槽 hair,hairShade；包 base",compliance/snapshots/；2026-12-30,否,否,否,是,否,不适用,可加工,自动生成,2026-12-30,季度

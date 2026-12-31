@@ -1,0 +1,421 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" data-schema="aas.svganim/0.1" data-clip="clip_viseme" data-fps="24" data-frames="8" data-stride="6">
+  <!-- 开放格式分层动画：8 矢量帧 / 2.0s / 绘制顺序与静态 SVG 一致 -->
+  <metadata>{"assetVersion": "0.1.0", "clip": "clip_viseme", "duration": 2.0, "fps": 24, "frames": 8, "schema": "aas.svganim/0.1", "stride": 6}</metadata>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g id="aas_clip_viseme_frame000" opacity="1" data-frame-index="0" data-source-frame="0" data-t="0.000000">
+    <animate attributeName="opacity" values="1;0;0;0;0;0;0;0" keyTimes="0.000000;0.125000;0.250000;0.375000;0.500000;0.625000;0.750000;0.875000" dur="2.0s" repeatCount="indefinite" calcMode="discrete"/>
+    <g id="aas_clip_viseme_f000" data-frame="0" data-t="0.000000" data-expression='{"blink":0.0,"browRaise":0.0,"gazeX":0.0,"gazeY":0.0,"headTilt":0.0,"mouthOpen":0.0,"smile":0.0}'>
+      <g id="aas_clip_viseme_f000_10_back_hair_bh_twin_mass" data-slot="back_hair" data-part="bh_twin" data-layer="mass" data-license="CC0-1.0">
+        <ellipse cx="256.00" cy="242.00" rx="86.00" ry="102.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="151.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="361.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="126.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="336.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f000_20_outfit_of_sailor_body" data-slot="outfit" data-part="of_sailor" data-layer="body" data-license="CC0-1.0">
+        <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="146.00,512.00 146.00,458.00 196.00,410.00 238.00,396.00 274.00,396.00 316.00,410.00 366.00,458.00 366.00,512.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="196.00,410.00 238.00,396.00 256.00,442.00 274.00,396.00 316.00,410.00 256.00,462.00" fill="#e6e6e6" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="232.00,402.00 280.00,402.00 270.00,452.00 242.00,452.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="242.00,452.00 270.00,452.00 282.00,496.00 256.00,486.00 230.00,496.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f000_30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+        <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#eec2a4" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#e6a77b" opacity="0.45"/>
+      </g>
+      <g id="aas_clip_viseme_f000_30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+        <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+        <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+      </g>
+      <g id="aas_clip_viseme_f000_40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+        <polyline points="196.00,244.00 214.00,232.00 234.00,230.00" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="278.00,230.00 298.00,232.00 316.00,244.00" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f000_50_eyes_ey_bright_eye" data-slot="eyes" data-part="ey_bright" data-layer="eye" data-license="CC0-1.0">
+        <ellipse cx="216.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="296.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="217.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="297.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="213.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <ellipse cx="293.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <polyline points="190.00,250.00 200.00,242.00 224.00,242.00 240.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="272.00,250.00 282.00,242.00 306.00,242.00 318.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f000_60_mouth_mo_smile_mouth" data-slot="mouth" data-part="mo_smile" data-layer="mouth" data-license="CC0-1.0">
+        <polyline points="238.00,332.40 248.00,339.60 264.00,339.60 274.00,332.40" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f000_70_front_hair_fh_bangs_bangs" data-slot="front_hair" data-part="fh_bangs" data-layer="bangs" data-license="CC0-1.0">
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 326.00,150.00 336.00,196.00 316.00,246.00 300.00,214.00 280.00,246.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#e85816" opacity="0.28"/>
+        <polygon points="176.00,190.00 190.00,300.00 202.00,300.00 196.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="316.00,190.00 310.00,300.00 322.00,300.00 336.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="aas_clip_viseme_frame001" opacity="0" data-frame-index="1" data-source-frame="6" data-t="0.250000">
+    <animate attributeName="opacity" values="0;1;0;0;0;0;0;0" keyTimes="0.000000;0.125000;0.250000;0.375000;0.500000;0.625000;0.750000;0.875000" dur="2.0s" repeatCount="indefinite" calcMode="discrete"/>
+    <g id="aas_clip_viseme_f001" data-frame="1" data-t="0.250000" data-expression='{"blink":0.0,"browRaise":0.177978515625,"gazeX":0.0,"gazeY":0.0,"headTilt":0.0,"mouthOpen":0.59326171875,"smile":0.5449462890625}'>
+      <g id="aas_clip_viseme_f001_10_back_hair_bh_twin_mass" data-slot="back_hair" data-part="bh_twin" data-layer="mass" data-license="CC0-1.0">
+        <ellipse cx="256.00" cy="242.00" rx="86.00" ry="102.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="151.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="361.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="126.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="336.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f001_20_outfit_of_sailor_body" data-slot="outfit" data-part="of_sailor" data-layer="body" data-license="CC0-1.0">
+        <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="146.00,512.00 146.00,458.00 196.00,410.00 238.00,396.00 274.00,396.00 316.00,410.00 366.00,458.00 366.00,512.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="196.00,410.00 238.00,396.00 256.00,442.00 274.00,396.00 316.00,410.00 256.00,462.00" fill="#e6e6e6" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="232.00,402.00 280.00,402.00 270.00,452.00 242.00,452.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="242.00,452.00 270.00,452.00 282.00,496.00 256.00,486.00 230.00,496.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f001_30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+        <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#eec2a4" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#e6a77b" opacity="0.45"/>
+      </g>
+      <g id="aas_clip_viseme_f001_30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+        <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+        <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+      </g>
+      <g id="aas_clip_viseme_f001_40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+        <polyline points="196.00,242.22 214.00,230.22 234.00,228.22" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="278.00,228.22 298.00,230.22 316.00,242.22" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f001_50_eyes_ey_bright_eye" data-slot="eyes" data-part="ey_bright" data-layer="eye" data-license="CC0-1.0">
+        <ellipse cx="216.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="296.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="217.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="297.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="213.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <ellipse cx="293.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <polyline points="190.00,250.00 200.00,242.00 224.00,242.00 240.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="272.00,250.00 282.00,242.00 306.00,242.00 318.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f001_60_mouth_mo_smile_mouth" data-slot="mouth" data-part="mo_smile" data-layer="mouth" data-license="CC0-1.0">
+        <polyline points="238.00,329.46 248.00,342.54 264.00,342.54 274.00,329.46" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f001_70_front_hair_fh_bangs_bangs" data-slot="front_hair" data-part="fh_bangs" data-layer="bangs" data-license="CC0-1.0">
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 326.00,150.00 336.00,196.00 316.00,246.00 300.00,214.00 280.00,246.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#e85816" opacity="0.28"/>
+        <polygon points="176.00,190.00 190.00,300.00 202.00,300.00 196.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="316.00,190.00 310.00,300.00 322.00,300.00 336.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="aas_clip_viseme_frame002" opacity="0" data-frame-index="2" data-source-frame="12" data-t="0.500000">
+    <animate attributeName="opacity" values="0;0;1;0;0;0;0;0" keyTimes="0.000000;0.125000;0.250000;0.375000;0.500000;0.625000;0.750000;0.875000" dur="2.0s" repeatCount="indefinite" calcMode="discrete"/>
+    <g id="aas_clip_viseme_f002" data-frame="2" data-t="0.500000" data-expression='{"blink":0.0,"browRaise":0.20709148839326352,"gazeX":0.0,"gazeY":0.0,"headTilt":0.0,"mouthOpen":0.43480655439235316,"smile":0.5441761492944925}'>
+      <g id="aas_clip_viseme_f002_10_back_hair_bh_twin_mass" data-slot="back_hair" data-part="bh_twin" data-layer="mass" data-license="CC0-1.0">
+        <ellipse cx="256.00" cy="242.00" rx="86.00" ry="102.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="151.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="361.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="126.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="336.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f002_20_outfit_of_sailor_body" data-slot="outfit" data-part="of_sailor" data-layer="body" data-license="CC0-1.0">
+        <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="146.00,512.00 146.00,458.00 196.00,410.00 238.00,396.00 274.00,396.00 316.00,410.00 366.00,458.00 366.00,512.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="196.00,410.00 238.00,396.00 256.00,442.00 274.00,396.00 316.00,410.00 256.00,462.00" fill="#e6e6e6" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="232.00,402.00 280.00,402.00 270.00,452.00 242.00,452.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="242.00,452.00 270.00,452.00 282.00,496.00 256.00,486.00 230.00,496.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f002_30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+        <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#eec2a4" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#e6a77b" opacity="0.45"/>
+      </g>
+      <g id="aas_clip_viseme_f002_30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+        <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+        <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+      </g>
+      <g id="aas_clip_viseme_f002_40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+        <polyline points="196.00,241.93 214.00,229.93 234.00,227.93" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="278.00,227.93 298.00,229.93 316.00,241.93" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f002_50_eyes_ey_bright_eye" data-slot="eyes" data-part="ey_bright" data-layer="eye" data-license="CC0-1.0">
+        <ellipse cx="216.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="296.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="217.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="297.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="213.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <ellipse cx="293.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <polyline points="190.00,250.00 200.00,242.00 224.00,242.00 240.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="272.00,250.00 282.00,242.00 306.00,242.00 318.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f002_60_mouth_mo_smile_mouth" data-slot="mouth" data-part="mo_smile" data-layer="mouth" data-license="CC0-1.0">
+        <polyline points="238.00,329.46 248.00,342.54 264.00,342.54 274.00,329.46" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f002_70_front_hair_fh_bangs_bangs" data-slot="front_hair" data-part="fh_bangs" data-layer="bangs" data-license="CC0-1.0">
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 326.00,150.00 336.00,196.00 316.00,246.00 300.00,214.00 280.00,246.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#e85816" opacity="0.28"/>
+        <polygon points="176.00,190.00 190.00,300.00 202.00,300.00 196.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="316.00,190.00 310.00,300.00 322.00,300.00 336.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="aas_clip_viseme_frame003" opacity="0" data-frame-index="3" data-source-frame="18" data-t="0.750000">
+    <animate attributeName="opacity" values="0;0;0;1;0;0;0;0" keyTimes="0.000000;0.125000;0.250000;0.375000;0.500000;0.625000;0.750000;0.875000" dur="2.0s" repeatCount="indefinite" calcMode="discrete"/>
+    <g id="aas_clip_viseme_f003" data-frame="3" data-t="0.750000" data-expression='{"blink":0.0,"browRaise":0.39449218750000004,"gazeX":0.0,"gazeY":0.0,"headTilt":0.0,"mouthOpen":0.7307609953703704,"smile":0.2921448206018518}'>
+      <g id="aas_clip_viseme_f003_10_back_hair_bh_twin_mass" data-slot="back_hair" data-part="bh_twin" data-layer="mass" data-license="CC0-1.0">
+        <ellipse cx="256.00" cy="242.00" rx="86.00" ry="102.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="151.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="361.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="126.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="336.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f003_20_outfit_of_sailor_body" data-slot="outfit" data-part="of_sailor" data-layer="body" data-license="CC0-1.0">
+        <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="146.00,512.00 146.00,458.00 196.00,410.00 238.00,396.00 274.00,396.00 316.00,410.00 366.00,458.00 366.00,512.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="196.00,410.00 238.00,396.00 256.00,442.00 274.00,396.00 316.00,410.00 256.00,462.00" fill="#e6e6e6" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="232.00,402.00 280.00,402.00 270.00,452.00 242.00,452.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="242.00,452.00 270.00,452.00 282.00,496.00 256.00,486.00 230.00,496.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f003_30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+        <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#eec2a4" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#e6a77b" opacity="0.45"/>
+      </g>
+      <g id="aas_clip_viseme_f003_30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+        <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+        <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+      </g>
+      <g id="aas_clip_viseme_f003_40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+        <polyline points="196.00,240.06 214.00,228.06 234.00,226.06" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="278.00,226.06 298.00,228.06 316.00,240.06" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f003_50_eyes_ey_bright_eye" data-slot="eyes" data-part="ey_bright" data-layer="eye" data-license="CC0-1.0">
+        <ellipse cx="216.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="296.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="217.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="297.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="213.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <ellipse cx="293.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <polyline points="190.00,250.00 200.00,242.00 224.00,242.00 240.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="272.00,250.00 282.00,242.00 306.00,242.00 318.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f003_60_mouth_mo_smile_mouth" data-slot="mouth" data-part="mo_smile" data-layer="mouth" data-license="CC0-1.0">
+        <polyline points="238.00,330.82 248.00,341.18 264.00,341.18 274.00,330.82" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f003_70_front_hair_fh_bangs_bangs" data-slot="front_hair" data-part="fh_bangs" data-layer="bangs" data-license="CC0-1.0">
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 326.00,150.00 336.00,196.00 316.00,246.00 300.00,214.00 280.00,246.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#e85816" opacity="0.28"/>
+        <polygon points="176.00,190.00 190.00,300.00 202.00,300.00 196.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="316.00,190.00 310.00,300.00 322.00,300.00 336.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="aas_clip_viseme_frame004" opacity="0" data-frame-index="4" data-source-frame="24" data-t="1.000000">
+    <animate attributeName="opacity" values="0;0;0;0;1;0;0;0" keyTimes="0.000000;0.125000;0.250000;0.375000;0.500000;0.625000;0.750000;0.875000" dur="2.0s" repeatCount="indefinite" calcMode="discrete"/>
+    <g id="aas_clip_viseme_f004" data-frame="4" data-t="1.000000" data-expression='{"blink":0.0,"browRaise":0.3047667638483965,"gazeX":0.0,"gazeY":0.0,"headTilt":0.0,"mouthOpen":0.5205685131195337,"smile":0.2287463556851312}'>
+      <g id="aas_clip_viseme_f004_10_back_hair_bh_twin_mass" data-slot="back_hair" data-part="bh_twin" data-layer="mass" data-license="CC0-1.0">
+        <ellipse cx="256.00" cy="242.00" rx="86.00" ry="102.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="151.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="361.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="126.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="336.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f004_20_outfit_of_sailor_body" data-slot="outfit" data-part="of_sailor" data-layer="body" data-license="CC0-1.0">
+        <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="146.00,512.00 146.00,458.00 196.00,410.00 238.00,396.00 274.00,396.00 316.00,410.00 366.00,458.00 366.00,512.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="196.00,410.00 238.00,396.00 256.00,442.00 274.00,396.00 316.00,410.00 256.00,462.00" fill="#e6e6e6" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="232.00,402.00 280.00,402.00 270.00,452.00 242.00,452.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="242.00,452.00 270.00,452.00 282.00,496.00 256.00,486.00 230.00,496.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f004_30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+        <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#eec2a4" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#e6a77b" opacity="0.45"/>
+      </g>
+      <g id="aas_clip_viseme_f004_30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+        <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+        <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+      </g>
+      <g id="aas_clip_viseme_f004_40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+        <polyline points="196.00,240.95 214.00,228.95 234.00,226.95" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="278.00,226.95 298.00,228.95 316.00,240.95" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f004_50_eyes_ey_bright_eye" data-slot="eyes" data-part="ey_bright" data-layer="eye" data-license="CC0-1.0">
+        <ellipse cx="216.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="296.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="217.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="297.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="213.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <ellipse cx="293.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <polyline points="190.00,250.00 200.00,242.00 224.00,242.00 240.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="272.00,250.00 282.00,242.00 306.00,242.00 318.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f004_60_mouth_mo_smile_mouth" data-slot="mouth" data-part="mo_smile" data-layer="mouth" data-license="CC0-1.0">
+        <polyline points="238.00,331.16 248.00,340.84 264.00,340.84 274.00,331.16" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f004_70_front_hair_fh_bangs_bangs" data-slot="front_hair" data-part="fh_bangs" data-layer="bangs" data-license="CC0-1.0">
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 326.00,150.00 336.00,196.00 316.00,246.00 300.00,214.00 280.00,246.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#e85816" opacity="0.28"/>
+        <polygon points="176.00,190.00 190.00,300.00 202.00,300.00 196.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="316.00,190.00 310.00,300.00 322.00,300.00 336.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="aas_clip_viseme_frame005" opacity="0" data-frame-index="5" data-source-frame="30" data-t="1.250000">
+    <animate attributeName="opacity" values="0;0;0;0;0;1;0;0" keyTimes="0.000000;0.125000;0.250000;0.375000;0.500000;0.625000;0.750000;0.875000" dur="2.0s" repeatCount="indefinite" calcMode="discrete"/>
+    <g id="aas_clip_viseme_f005" data-frame="5" data-t="1.250000" data-expression='{"blink":0.0,"browRaise":0.14587890625000005,"gazeX":0.0,"gazeY":0.0,"headTilt":0.0,"mouthOpen":0.5661523437499999,"smile":0.5481249999999998}'>
+      <g id="aas_clip_viseme_f005_10_back_hair_bh_twin_mass" data-slot="back_hair" data-part="bh_twin" data-layer="mass" data-license="CC0-1.0">
+        <ellipse cx="256.00" cy="242.00" rx="86.00" ry="102.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="151.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="361.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="126.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="336.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f005_20_outfit_of_sailor_body" data-slot="outfit" data-part="of_sailor" data-layer="body" data-license="CC0-1.0">
+        <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="146.00,512.00 146.00,458.00 196.00,410.00 238.00,396.00 274.00,396.00 316.00,410.00 366.00,458.00 366.00,512.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="196.00,410.00 238.00,396.00 256.00,442.00 274.00,396.00 316.00,410.00 256.00,462.00" fill="#e6e6e6" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="232.00,402.00 280.00,402.00 270.00,452.00 242.00,452.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="242.00,452.00 270.00,452.00 282.00,496.00 256.00,486.00 230.00,496.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f005_30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+        <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#eec2a4" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#e6a77b" opacity="0.45"/>
+      </g>
+      <g id="aas_clip_viseme_f005_30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+        <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+        <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+      </g>
+      <g id="aas_clip_viseme_f005_40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+        <polyline points="196.00,242.54 214.00,230.54 234.00,228.54" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="278.00,228.54 298.00,230.54 316.00,242.54" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f005_50_eyes_ey_bright_eye" data-slot="eyes" data-part="ey_bright" data-layer="eye" data-license="CC0-1.0">
+        <ellipse cx="216.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="296.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="217.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="297.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="213.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <ellipse cx="293.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <polyline points="190.00,250.00 200.00,242.00 224.00,242.00 240.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="272.00,250.00 282.00,242.00 306.00,242.00 318.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f005_60_mouth_mo_smile_mouth" data-slot="mouth" data-part="mo_smile" data-layer="mouth" data-license="CC0-1.0">
+        <polyline points="238.00,329.44 248.00,342.56 264.00,342.56 274.00,329.44" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f005_70_front_hair_fh_bangs_bangs" data-slot="front_hair" data-part="fh_bangs" data-layer="bangs" data-license="CC0-1.0">
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 326.00,150.00 336.00,196.00 316.00,246.00 300.00,214.00 280.00,246.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#e85816" opacity="0.28"/>
+        <polygon points="176.00,190.00 190.00,300.00 202.00,300.00 196.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="316.00,190.00 310.00,300.00 322.00,300.00 336.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="aas_clip_viseme_frame006" opacity="0" data-frame-index="6" data-source-frame="36" data-t="1.500000">
+    <animate attributeName="opacity" values="0;0;0;0;0;0;1;0" keyTimes="0.000000;0.125000;0.250000;0.375000;0.500000;0.625000;0.750000;0.875000" dur="2.0s" repeatCount="indefinite" calcMode="discrete"/>
+    <g id="aas_clip_viseme_f006" data-frame="6" data-t="1.500000" data-expression='{"blink":0.0,"browRaise":0.05555555555555558,"gazeX":0.0,"gazeY":0.0,"headTilt":0.0,"mouthOpen":0.2574074074074076,"smile":0.43333333333333346}'>
+      <g id="aas_clip_viseme_f006_10_back_hair_bh_twin_mass" data-slot="back_hair" data-part="bh_twin" data-layer="mass" data-license="CC0-1.0">
+        <ellipse cx="256.00" cy="242.00" rx="86.00" ry="102.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="151.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="361.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="126.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="336.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f006_20_outfit_of_sailor_body" data-slot="outfit" data-part="of_sailor" data-layer="body" data-license="CC0-1.0">
+        <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="146.00,512.00 146.00,458.00 196.00,410.00 238.00,396.00 274.00,396.00 316.00,410.00 366.00,458.00 366.00,512.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="196.00,410.00 238.00,396.00 256.00,442.00 274.00,396.00 316.00,410.00 256.00,462.00" fill="#e6e6e6" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="232.00,402.00 280.00,402.00 270.00,452.00 242.00,452.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="242.00,452.00 270.00,452.00 282.00,496.00 256.00,486.00 230.00,496.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f006_30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+        <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#eec2a4" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#e6a77b" opacity="0.45"/>
+      </g>
+      <g id="aas_clip_viseme_f006_30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+        <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+        <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+      </g>
+      <g id="aas_clip_viseme_f006_40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+        <polyline points="196.00,243.44 214.00,231.44 234.00,229.44" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="278.00,229.44 298.00,231.44 316.00,243.44" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f006_50_eyes_ey_bright_eye" data-slot="eyes" data-part="ey_bright" data-layer="eye" data-license="CC0-1.0">
+        <ellipse cx="216.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="296.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="217.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="297.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="213.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <ellipse cx="293.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <polyline points="190.00,250.00 200.00,242.00 224.00,242.00 240.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="272.00,250.00 282.00,242.00 306.00,242.00 318.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f006_60_mouth_mo_smile_mouth" data-slot="mouth" data-part="mo_smile" data-layer="mouth" data-license="CC0-1.0">
+        <polyline points="238.00,330.06 248.00,341.94 264.00,341.94 274.00,330.06" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f006_70_front_hair_fh_bangs_bangs" data-slot="front_hair" data-part="fh_bangs" data-layer="bangs" data-license="CC0-1.0">
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 326.00,150.00 336.00,196.00 316.00,246.00 300.00,214.00 280.00,246.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#e85816" opacity="0.28"/>
+        <polygon points="176.00,190.00 190.00,300.00 202.00,300.00 196.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="316.00,190.00 310.00,300.00 322.00,300.00 336.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="aas_clip_viseme_frame007" opacity="0" data-frame-index="7" data-source-frame="42" data-t="1.750000">
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;1" keyTimes="0.000000;0.125000;0.250000;0.375000;0.500000;0.625000;0.750000;0.875000" dur="2.0s" repeatCount="indefinite" calcMode="discrete"/>
+    <g id="aas_clip_viseme_f007" data-frame="7" data-t="1.750000" data-expression='{"blink":0.0,"browRaise":0.008223379629629643,"gazeX":0.0,"gazeY":0.0,"headTilt":0.0,"mouthOpen":0.02467013888888893,"smile":0.06989872685185194}'>
+      <g id="aas_clip_viseme_f007_10_back_hair_bh_twin_mass" data-slot="back_hair" data-part="bh_twin" data-layer="mass" data-license="CC0-1.0">
+        <ellipse cx="256.00" cy="242.00" rx="86.00" ry="102.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="151.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="361.00" cy="319.00" rx="35.00" ry="133.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="126.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="336.00" y="190.00" width="50.00" height="24.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f007_20_outfit_of_sailor_body" data-slot="outfit" data-part="of_sailor" data-layer="body" data-license="CC0-1.0">
+        <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="146.00,512.00 146.00,458.00 196.00,410.00 238.00,396.00 274.00,396.00 316.00,410.00 366.00,458.00 366.00,512.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="196.00,410.00 238.00,396.00 256.00,442.00 274.00,396.00 316.00,410.00 256.00,462.00" fill="#e6e6e6" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="232.00,402.00 280.00,402.00 270.00,452.00 242.00,452.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="242.00,452.00 270.00,452.00 282.00,496.00 256.00,486.00 230.00,496.00" fill="#ff6b81" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f007_30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+        <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#eec2a4" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#eec2a4" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#e6a77b" opacity="0.45"/>
+      </g>
+      <g id="aas_clip_viseme_f007_30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+        <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+        <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+      </g>
+      <g id="aas_clip_viseme_f007_40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+        <polyline points="196.00,243.92 214.00,231.92 234.00,229.92" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="278.00,229.92 298.00,231.92 316.00,243.92" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f007_50_eyes_ey_bright_eye" data-slot="eyes" data-part="ey_bright" data-layer="eye" data-license="CC0-1.0">
+        <ellipse cx="216.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="296.00" cy="274.00" rx="24.00" ry="24.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <ellipse cx="217.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="297.00" cy="275.00" rx="15.00" ry="19.00" fill="#4aa8ff"/>
+        <ellipse cx="213.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <ellipse cx="293.00" cy="266.00" rx="5.00" ry="6.00" fill="#ffffff"/>
+        <polyline points="190.00,250.00 200.00,242.00 224.00,242.00 240.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="272.00,250.00 282.00,242.00 306.00,242.00 318.00,250.00" fill="none" stroke="#3b3340" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f007_60_mouth_mo_smile_mouth" data-slot="mouth" data-part="mo_smile" data-layer="mouth" data-license="CC0-1.0">
+        <polyline points="238.00,332.02 248.00,339.98 264.00,339.98 274.00,332.02" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="aas_clip_viseme_f007_70_front_hair_fh_bangs_bangs" data-slot="front_hair" data-part="fh_bangs" data-layer="bangs" data-license="CC0-1.0">
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 326.00,150.00 336.00,196.00 316.00,246.00 300.00,214.00 280.00,246.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#f3a683" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="176.00,196.00 186.00,150.00 256.00,124.00 256.00,212.00 232.00,246.00 212.00,214.00 196.00,246.00" fill="#e85816" opacity="0.28"/>
+        <polygon points="176.00,190.00 190.00,300.00 202.00,300.00 196.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="316.00,190.00 310.00,300.00 322.00,300.00 336.00,190.00" fill="#f3a683" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

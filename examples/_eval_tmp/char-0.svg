@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- schema=aas.character/0.1 seed=0 assetVersion=0.1.0 -->
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g id="10_back_hair_bh_short_mass" data-slot="back_hair" data-part="bh_short" data-layer="mass" data-license="CC0-1.0">
+    <ellipse cx="256.00" cy="245.00" rx="92.00" ry="105.00" fill="#e17055" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="164.00,280.00 186.00,340.00 220.00,348.00 200.00,280.00" fill="#b33c20" opacity="0.5"/>
+  </g>
+  <g id="20_outfit_of_hoodie_body" data-slot="outfit" data-part="of_hoodie" data-layer="body" data-license="CC0-1.0">
+    <rect x="238.00" y="348.00" width="36.00" height="58.00" fill="#f8d9c0" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="256.00" cy="434.00" rx="84.00" ry="52.00" fill="#3d4649" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="142.00,512.00 142.00,462.00 198.00,414.00 238.00,402.00 274.00,402.00 314.00,414.00 370.00,462.00 370.00,512.00" fill="#2d3436" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="226.00,404.00 286.00,404.00 256.00,452.00" fill="#3d4649" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="238.00,410.00 236.00,486.00" fill="none" stroke="#00cec9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="274.00,410.00 276.00,486.00" fill="none" stroke="#00cec9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="30_face_fc_round_base" data-slot="face" data-part="fc_round" data-layer="base" data-license="CC0-1.0">
+    <ellipse cx="184.00" cy="235.00" rx="8.00" ry="29.00" fill="#f8d9c0" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="328.00" cy="235.00" rx="8.00" ry="29.00" fill="#f8d9c0" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="186.00,214.00 186.00,300.00 206.00,344.00 232.00,368.00 280.00,368.00 306.00,344.00 326.00,300.00 326.00,214.00 256.00,178.00" fill="#f8d9c0" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="326.00,214.00 326.00,300.00 306.00,344.00 280.00,368.00 290.00,340.00 310.00,292.00 310.00,218.00" fill="#f3bc90" opacity="0.45"/>
+  </g>
+  <g id="30_face_fc_round_blush" data-slot="face" data-part="fc_round" data-layer="blush" data-license="CC0-1.0">
+    <ellipse cx="211.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+    <ellipse cx="301.00" cy="310.00" rx="15.00" ry="8.00" fill="#ffb3bd" opacity="0.6"/>
+  </g>
+  <g id="40_brows_br_angled_brow" data-slot="brows" data-part="br_angled" data-layer="brow" data-license="CC0-1.0">
+    <polyline points="196.00,244.00 214.00,232.00 234.00,230.00" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="278.00,230.00 298.00,232.00 316.00,244.00" fill="none" stroke="#3b3340" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="50_eyes_ey_sharp_eye" data-slot="eyes" data-part="ey_sharp" data-layer="eye" data-license="CC0-1.0">
+    <polygon points="190.00,274.00 204.00,254.00 232.00,256.00 240.00,276.00 216.00,292.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="272.00,276.00 280.00,256.00 308.00,254.00 322.00,274.00 296.00,292.00" fill="#ffffff" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="218.00" cy="272.00" rx="10.00" ry="14.00" fill="#fdcb6e"/>
+    <ellipse cx="298.00" cy="272.00" rx="10.00" ry="14.00" fill="#fdcb6e"/>
+  </g>
+  <g id="60_mouth_mo_neutral_mouth" data-slot="mouth" data-part="mo_neutral" data-layer="mouth" data-license="CC0-1.0">
+    <polyline points="244.00,338.00 268.00,338.00" fill="none" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="70_front_hair_fh_side_bangs" data-slot="front_hair" data-part="fh_side" data-layer="bangs" data-license="CC0-1.0">
+    <polygon points="174.00,200.00 184.00,148.00 256.00,122.00 336.00,152.00 338.00,206.00 318.00,240.00 292.00,206.00 256.00,226.00 220.00,258.00 196.00,250.00" fill="#e17055" stroke="#3b3340" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="256.00,122.00 336.00,152.00 338.00,206.00 318.00,240.00 292.00,206.00 256.00,226.00" fill="#b33c20" opacity="0.3"/>
+    <polygon points="174.00,196.00 188.00,312.00 202.00,312.00 196.00,190.00" fill="#e17055" stroke="#3b3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="80_accessory_ac_glasses_acc" data-slot="accessory" data-part="ac_glasses" data-layer="acc" data-license="CC0-1.0">
+    <ellipse cx="216.00" cy="274.00" rx="28.00" ry="28.00" fill="none" stroke="#3b3340" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="296.00" cy="274.00" rx="28.00" ry="28.00" fill="none" stroke="#3b3340" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="244.00,262.00 256.00,258.00 268.00,262.00" fill="none" stroke="#3b3340" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

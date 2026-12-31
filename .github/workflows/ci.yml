@@ -1,0 +1,33 @@
+name: release-gates
+
+# 发布闸门 CI：与 tools/ci.sh 调用同一套命令，判据唯一为 `python cli.py release`。
+# 不依赖任何第三方服务；Playwright 仅用于真实浏览器实测，不进入前端运行时。
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      # 浏览器二进制供 tools/*_check.js 使用；tools/browser_env.js 自动选择路径，前端运行时不需要
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install chromium
+
+      - name: Run release gates
+        run: bash tools/ci.sh

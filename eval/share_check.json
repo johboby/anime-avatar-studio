@@ -1,0 +1,42 @@
+{
+  "note": "真实 Chromium 下 http 静态托管 + file:// 双环境的角色复用闭环实测；分享链接仅使用 URL hash（base64url 编码的角色 JSON），不产生任何网络请求、不需要服务端。导入与还原共用 A.validate 闸门。耗时/状态码以本 json 最新一次结果为准。",
+  "generatedAt": "2026-12-31T01:24:47.222Z",
+  "origin": "http://127.0.0.1:45831",
+  "mainUrl": "http://127.0.0.1:45831/dist/index.html",
+  "workerEnabled": true,
+  "externalNetworkRequests": [],
+  "zeroExternalRequests": true,
+  "pageErrors": [],
+  "importFlow": {
+    "exported": true,
+    "restored": true,
+    "seed0": "4242",
+    "seedChanged": true,
+    "message": "已导入 char-4242"
+  },
+  "shareFlow": {
+    "hashPrefix": "c=eyJzY2hlbW",
+    "hashBytes": 1073,
+    "generated": true,
+    "restored": true,
+    "sameHashOnNewPage": "#c=eyJzY2hlbWEiOiJhYXMuY2hhcmFjdGVyLzAuMSIsImlkIjoiY2hhci00MjQyIiwic2VlZCI6NDI0MiwiYXNzZXRWZXJzaW9uIjoiMC4xLjAiLCJyZXNvbHZlclZlcnNpb24iOiIwLjIuMC13ZWIiLCJwYXJ0cyI6eyJiYWNrX2hhaXIiOiJiaF9zaG9ydCIsIm91dGZpdCI6Im9mX3NhaWxvciIsImZhY2UiOiJmY19zbGltIiwiYnJvd3MiOiJicl9hbmdsZWQiLCJleWVzIjoiZXlfc2hhcnAiLCJtb3V0aCI6Im1vX3NtaWxlIiwiZnJvbnRfaGFpciI6ImZoX2JhbmdzIiwiYWNjZXNzb3J5IjoiYWNfcmliYm9uIn0sImNvbG9ycyI6eyJsaW5lIjoiIzNiMzM0MCIsIndoaXRlIjoiI2ZmZmZmZiIsImhpZ2hsaWdodCI6IiNmZmZmZmYiLCJza2luIjoiI2Y4ZDljMCIsInNraW5TaGFkZSI6IiNmM2JjOTAiLCJibHVzaCI6IiNmZmIzYmQiLCJoYWlyIjoiIzc0YjlmZiIsImhhaXJTaGFkZSI6IiMwMDdkZmMiLCJpcmlzIjoiI2EyOWJmZSIsImNsb3RoIjoiI2RmZTZmNSIsImNsb3RoU2hhZGUiOiIjYmJjYWVhIiwiYWNjZW50IjoiI2U4NDM5MyJ9LCJleHByZXNzaW9uIjp7ImJsaW5rIjowLCJnYXplWCI6MCwiZ2F6ZVkiOjAsInNtaWxlIjowLjUsImJyb3dSYWlzZSI6MCwiaGVhZFRpbHQiOjAsIm1vdXRoT3BlbiI6MH0sImxpY2Vuc2UiOnsiYXNzZXRzIjoiQ0MwLTEuMO-8iOacrOaWh-S7tuWPiuaJgOWumuS5ieWbvuWFg-eUseacrOmhueebruWOn-WIm--8jOS7heeUqOS6juWOn-Wei-a8lOekuu-8iSIsIm91dHB1dCI6IueUseaJgOeUqOmDqOS7tuiuuOWPr-WGs-WumiJ9LCJwYXJhbWV0ZXJTbmFwc2hvdCI6ImE5NjA1NTVkIn0",
+    "statusHasSeed": true
+  },
+  "badHash": {
+    "rejected": true,
+    "stillUsable": true,
+    "message": "分享链接无效：Unexpected token 'o', \"not-json\" is not valid JSON"
+  },
+  "rejectFlow": {
+    "rejected": true,
+    "seedAfter": "42",
+    "idAfter": "42",
+    "statusUsable": true,
+    "message": "导入被拒绝：未知槽位: hair; 未知部件: part_does_not_exist; 参数快照不一致"
+  },
+  "fileFlow": {
+    "restored": true,
+    "message": "已从分享链接还原 char-4242"
+  },
+  "decision": "GO"
+}

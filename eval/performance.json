@@ -1,0 +1,31 @@
+{
+  "note": "Worker 内测量，规避主线程 UI 抖动；512px 线稿，5 次取中位数",
+  "canvas": 512,
+  "indexPixels": 246886,
+  "regionCount": 55,
+  "runs": 5,
+  "suggestMsP50": 9.364,
+  "paintMsP50": 2.96,
+  "samples": [
+    {
+      "suggestMs": 13.039,
+      "paintMs": 5.978
+    },
+    {
+      "suggestMs": 9.364,
+      "paintMs": 1.796
+    },
+    {
+      "suggestMs": 8.625,
+      "paintMs": 2.96
+    },
+    {
+      "suggestMs": 8.72,
+      "paintMs": 6.237
+    },
+    {
+      "suggestMs": 10.612,
+      "paintMs": 1.67
+    }
+  ]
+}

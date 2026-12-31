@@ -1,0 +1,4 @@
+条目ID,名称,版本,来源URL,代码许可SPDX,权重许可,数据许可,许可文本本地留存路径与取得日期,是否含再分发限制,是否含copyleft及链路位置,是否要求署名及署名文案,商用是否允许,是否需签约及合同编号,训练数据来源与授权凭证,生成的派生资产许可归属,审查人,审查日期,复核周期
+AAS-001,anime-avatar-studio 示例部件库,0.1.0,assets/registry.json,CC0-1.0,不适用,原创图元无训练数据,compliance/snapshots/CC0.txt,否,否,否,是,否,不适用,用户与平台按服务协议约定,示例,2026-12-29,季度
+AAS-002,Pillow,10.4.0,https://github.com/python-pillow/Pillow,HPND,不适用,不适用,compliance/snapshots/Pillow-LICENSE,否,否,否,是,否,不适用,不影响输出资产,示例,2026-12-29,季度
+TAG2PIX-REF,Tag2Pix 官方权重（参考项 禁止入库）,ICCV2019,https://github.com/uni456/Tag2Pix,MIT,仅非商用且明确禁止再分发,配对数据许可待核实,compliance/snapshots/Tag2Pix-README,是,否,否,否,否,待核实,不适用,示例,2026-12-29,季度

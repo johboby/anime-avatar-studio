@@ -1,0 +1,74 @@
+[
+  {
+    "index": 0,
+    "file": "00_back_hair_bh_twin_mass.png",
+    "slot": "back_hair",
+    "slotOrder": 10,
+    "part": "bh_twin",
+    "layer": "mass",
+    "license": "CC0-1.0"
+  },
+  {
+    "index": 1,
+    "file": "01_outfit_of_sailor_body.png",
+    "slot": "outfit",
+    "slotOrder": 20,
+    "part": "of_sailor",
+    "layer": "body",
+    "license": "CC0-1.0"
+  },
+  {
+    "index": 2,
+    "file": "02_face_fc_round_base.png",
+    "slot": "face",
+    "slotOrder": 30,
+    "part": "fc_round",
+    "layer": "base",
+    "license": "CC0-1.0"
+  },
+  {
+    "index": 3,
+    "file": "03_face_fc_round_blush.png",
+    "slot": "face",
+    "slotOrder": 30,
+    "part": "fc_round",
+    "layer": "blush",
+    "license": "CC0-1.0"
+  },
+  {
+    "index": 4,
+    "file": "04_brows_br_angled_brow.png",
+    "slot": "brows",
+    "slotOrder": 40,
+    "part": "br_angled",
+    "layer": "brow",
+    "license": "CC0-1.0"
+  },
+  {
+    "index": 5,
+    "file": "05_eyes_ey_bright_eye.png",
+    "slot": "eyes",
+    "slotOrder": 50,
+    "part": "ey_bright",
+    "layer": "eye",
+    "license": "CC0-1.0"
+  },
+  {
+    "index": 6,
+    "file": "06_mouth_mo_smile_mouth.png",
+    "slot": "mouth",
+    "slotOrder": 60,
+    "part": "mo_smile",
+    "layer": "mouth",
+    "license": "CC0-1.0"
+  },
+  {
+    "index": 7,
+    "file": "07_front_hair_fh_bangs_bangs.png",
+    "slot": "front_hair",
+    "slotOrder": 70,
+    "part": "fh_bangs",
+    "layer": "bangs",
+    "license": "CC0-1.0"
+  }
+]

@@ -1,0 +1,4 @@
+﻿条目ID,名称,版本,来源URL,代码许可SPDX,权重许可,数据许可,许可文本本地留存路径与取得日期,是否含再分发限制,是否含copyleft及链路位置,是否要求署名及署名文案,商用是否允许,是否需签约及合同编号,训练数据来源与授权凭证,生成的派生资产许可归属,审查人,审查日期,复核周期
+PACK_EYE_STUDIO,眼眸工作室,1.0.0#fe564083238e,assets/packs/pack_eye_studio.json,CC-BY-4.0,不适用（无神经网络权重）,原创图元，13 个部件；创作者 AAS 程序化生成器,compliance/snapshots/；2026-12-29,否,否,是：需标注创作者 AAS 程序化生成器,是,否,不适用,可加工,自动生成,2026-12-29,季度
+PACK_HAIR_LAB,发型实验室,1.0.0#0b5c0538f536,assets/packs/pack_hair_lab.json,CC0-1.0,不适用（无神经网络权重）,原创图元，17 个部件；创作者 AAS 程序化生成器,compliance/snapshots/；2026-12-29,否,否,是：需标注创作者 AAS 程序化生成器,是,否,不适用,可加工,自动生成,2026-12-29,季度
+PACK_OUTFIT_ATELIER,服装工坊（非商用示例）,0.9.0#b0ced8ee8fc3,assets/packs/pack_outfit_atelier.json,CC-BY-NC-4.0,不适用（无神经网络权重）,原创图元，6 个部件；创作者 示例创作者,compliance/snapshots/；2026-12-29,是,否,是：需标注创作者 示例创作者,否,需取得创作者书面授权,不适用,禁止改作,自动生成,2026-12-29,季度

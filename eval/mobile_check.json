@@ -1,0 +1,59 @@
+{
+  "note": "Playwright 模拟 390×844 触屏手机竖屏，file:// 打开工作台实测；页面 JS 与 Worker 逻辑不变，仅 CSS 响应式布局与本机存档。耗时随机器负载波动，以本 json 最新一次结果为准。",
+  "generatedAt": "2026-12-31T01:24:33.822Z",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2,
+    "isMobile": true,
+    "hasTouch": true
+  },
+  "url": "file:///data/workspace/anime-avatar-studio/web/index.html",
+  "loadMs": 839,
+  "status": "角色 char-42 · seed 42资产版本 0.1.0 · 快照 4668d2a3部件 8/8 · 图层 9 · 图元 31校验 PASS · 兼容冲突 0组合空间约 3,888 · 画布 512px渲染 0.6 ms · 撤销栈 0 · 上色笔触 0Worker 已启用 · 动画 停止 · 建议位 开建议来源 主线程 · 姿态预设 5 组",
+  "workerEnabled": true,
+  "externalNetworkRequests": [],
+  "zeroExternalRequests": true,
+  "pageErrors": [],
+  "layout": {
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "canvasCssWidth": 352,
+    "canvasCssHeight": 352,
+    "canvasAttrWidth": 512,
+    "canvasAttrHeight": 512,
+    "stageWidth": 370,
+    "columns": "flex",
+    "noHorizontalOverflow": true,
+    "canvasFitsStage": true,
+    "canvasSquare": true
+  },
+  "draft": {
+    "supported": true,
+    "saveOk": true,
+    "restoredSeed": "42",
+    "clearOk": true,
+    "restoreOk": true,
+    "storedOk": true,
+    "seedBefore": "42",
+    "seedChanged": true,
+    "saveMsg": "已保存 char-42 到本机",
+    "restoreMsg": "已恢复 char-42"
+  },
+  "paint": {
+    "ran": true,
+    "stroke": true,
+    "status": "角色 char-42 · seed 42资产版本 0.1.0 · 快照 4668d2a3部件 8/8 · 图层 9 · 图元 31校验 PASS · 兼容冲突 0组合空间约 3,888 · 画布 512px渲染 0.6 ms · 撤销栈 2 · 上色笔触 1 · 未填率 91.9%Worker 已启用 · 动画 停止 "
+  },
+  "export": {
+    "ok": true,
+    "wallMs": 1978,
+    "downloadBytes": 2853080,
+    "outputDims": [
+      1024,
+      1024
+    ],
+    "message": "APNG 48 帧 · 2786KB · 1024px · 局部帧"
+  },
+  "decision": "GO"
+}

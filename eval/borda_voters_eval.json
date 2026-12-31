@@ -1,0 +1,432 @@
+{
+  "note": "离线研究评测，不改动生产 provider 契约。第三 voter 为纯规则「接壤已填优先 + 小区域优先」，Borda 泛化为任意榜单聚合；颜色始终继承 diffusion 榜（与生产 hybrid 语义一致）。",
+  "schemes": {
+    "two": {
+      "rule": 0.5,
+      "diffusion": 0.5
+    },
+    "three": {
+      "rule": 0.3333333333333333,
+      "diffusion": 0.3333333333333333,
+      "adjacency": 0.3333333333333333
+    },
+    "three_coverage": {
+      "rule": 0.5,
+      "diffusion": 0.3,
+      "adjacency": 0.2
+    }
+  },
+  "cases": 18,
+  "rows": [
+    {
+      "startStrokes": 5,
+      "k": 3,
+      "scheme": "two",
+      "voters": 2,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "afterUnfilled": 0.0734,
+      "inheritedColor": 3,
+      "medianArea": 5587,
+      "topRegions": [
+        2,
+        1,
+        54
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "k": 3,
+      "scheme": "three",
+      "voters": 3,
+      "weights": {
+        "rule": 0.3333333333333333,
+        "diffusion": 0.3333333333333333,
+        "adjacency": 0.3333333333333333
+      },
+      "afterUnfilled": 0.1165,
+      "inheritedColor": 3,
+      "medianArea": 332,
+      "topRegions": [
+        54,
+        21,
+        22
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "k": 3,
+      "scheme": "three_coverage",
+      "voters": 3,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.3,
+        "adjacency": 0.2
+      },
+      "afterUnfilled": 0.0734,
+      "inheritedColor": 3,
+      "medianArea": 5587,
+      "topRegions": [
+        54,
+        2,
+        1
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "k": 5,
+      "scheme": "two",
+      "voters": 2,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "afterUnfilled": 0.063,
+      "inheritedColor": 5,
+      "medianArea": 1290,
+      "topRegions": [
+        2,
+        1,
+        54,
+        7,
+        8
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "k": 5,
+      "scheme": "three",
+      "voters": 3,
+      "weights": {
+        "rule": 0.3333333333333333,
+        "diffusion": 0.3333333333333333,
+        "adjacency": 0.3333333333333333
+      },
+      "afterUnfilled": 0.0887,
+      "inheritedColor": 5,
+      "medianArea": 1259,
+      "topRegions": [
+        54,
+        21,
+        22,
+        2,
+        7
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "k": 5,
+      "scheme": "three_coverage",
+      "voters": 3,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.3,
+        "adjacency": 0.2
+      },
+      "afterUnfilled": 0.063,
+      "inheritedColor": 5,
+      "medianArea": 1290,
+      "topRegions": [
+        54,
+        2,
+        1,
+        7,
+        8
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "k": 8,
+      "scheme": "two",
+      "voters": 2,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "afterUnfilled": 0.0459,
+      "inheritedColor": 6,
+      "medianArea": 1287.0,
+      "topRegions": [
+        2,
+        1,
+        54,
+        7,
+        8,
+        21,
+        39,
+        30
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "k": 8,
+      "scheme": "three",
+      "voters": 3,
+      "weights": {
+        "rule": 0.3333333333333333,
+        "diffusion": 0.3333333333333333,
+        "adjacency": 0.3333333333333333
+      },
+      "afterUnfilled": 0.0577,
+      "inheritedColor": 7,
+      "medianArea": 1271.5,
+      "topRegions": [
+        54,
+        21,
+        22,
+        2,
+        7,
+        1,
+        8,
+        30
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 5,
+      "k": 8,
+      "scheme": "three_coverage",
+      "voters": 3,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.3,
+        "adjacency": 0.2
+      },
+      "afterUnfilled": 0.0459,
+      "inheritedColor": 6,
+      "medianArea": 1287.0,
+      "topRegions": [
+        54,
+        2,
+        1,
+        7,
+        8,
+        21,
+        39,
+        30
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 3,
+      "scheme": "two",
+      "voters": 2,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "afterUnfilled": 0.0309,
+      "inheritedColor": 2,
+      "medianArea": 1284,
+      "topRegions": [
+        54,
+        7,
+        8
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 3,
+      "scheme": "three",
+      "voters": 3,
+      "weights": {
+        "rule": 0.3333333333333333,
+        "diffusion": 0.3333333333333333,
+        "adjacency": 0.3333333333333333
+      },
+      "afterUnfilled": 0.039,
+      "inheritedColor": 3,
+      "medianArea": 332,
+      "topRegions": [
+        54,
+        21,
+        22
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 3,
+      "scheme": "three_coverage",
+      "voters": 3,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.3,
+        "adjacency": 0.2
+      },
+      "afterUnfilled": 0.0309,
+      "inheritedColor": 2,
+      "medianArea": 1284,
+      "topRegions": [
+        54,
+        7,
+        8
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 5,
+      "scheme": "two",
+      "voters": 2,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "afterUnfilled": 0.0265,
+      "inheritedColor": 3,
+      "medianArea": 1259,
+      "topRegions": [
+        54,
+        7,
+        8,
+        30,
+        21
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 5,
+      "scheme": "three",
+      "voters": 3,
+      "weights": {
+        "rule": 0.3333333333333333,
+        "diffusion": 0.3333333333333333,
+        "adjacency": 0.3333333333333333
+      },
+      "afterUnfilled": 0.0285,
+      "inheritedColor": 4,
+      "medianArea": 1259,
+      "topRegions": [
+        54,
+        21,
+        22,
+        7,
+        8
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 5,
+      "scheme": "three_coverage",
+      "voters": 3,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.3,
+        "adjacency": 0.2
+      },
+      "afterUnfilled": 0.0265,
+      "inheritedColor": 3,
+      "medianArea": 1259,
+      "topRegions": [
+        54,
+        7,
+        8,
+        21,
+        30
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 8,
+      "scheme": "two",
+      "voters": 2,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.5
+      },
+      "afterUnfilled": 0.0189,
+      "inheritedColor": 4,
+      "medianArea": 829.0,
+      "topRegions": [
+        54,
+        7,
+        8,
+        30,
+        21,
+        22,
+        9,
+        31
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 8,
+      "scheme": "three",
+      "voters": 3,
+      "weights": {
+        "rule": 0.3333333333333333,
+        "diffusion": 0.3333333333333333,
+        "adjacency": 0.3333333333333333
+      },
+      "afterUnfilled": 0.0198,
+      "inheritedColor": 4,
+      "medianArea": 728.0,
+      "topRegions": [
+        54,
+        21,
+        22,
+        7,
+        8,
+        30,
+        31,
+        44
+      ],
+      "suggestionErrors": []
+    },
+    {
+      "startStrokes": 10,
+      "k": 8,
+      "scheme": "three_coverage",
+      "voters": 3,
+      "weights": {
+        "rule": 0.5,
+        "diffusion": 0.3,
+        "adjacency": 0.2
+      },
+      "afterUnfilled": 0.0189,
+      "inheritedColor": 4,
+      "medianArea": 829.0,
+      "topRegions": [
+        54,
+        7,
+        8,
+        21,
+        30,
+        22,
+        9,
+        31
+      ],
+      "suggestionErrors": []
+    }
+  ],
+  "bestUnfilledWins": {
+    "two": 6,
+    "three": 0,
+    "three_coverage": 0
+  },
+  "consistentNoWorseThanTwo": {
+    "three": false,
+    "three_coverage": true
+  },
+  "strictlyBetterThanTwoCount": {
+    "three": 0,
+    "three_coverage": 0
+  },
+  "conclusion": "三 voter 方案最多与两榜打平（three_coverage 一致不劣），但**零次严格更优**，且三榜等权在部分组明显更差；增加 voter 未带来收益，故**不加入生产**，保持 rule+diffusion 两榜以控制契约与双运行时维护面。这与『每次扩展都编译回既有事实来源』的架构节制原则一致，也把差距清单第 4 项的剩余方向收敛为明确结论。"
+}

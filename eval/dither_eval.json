@@ -1,0 +1,38 @@
+{
+  "note": "Floyd–Steinberg 误差扩散：块均值误差衡量感知区域色偏，逐像素误差衡量噪声；体积为 LZW 后 GIF 字节",
+  "canvas": 64,
+  "frames": 6,
+  "blockSize": 4,
+  "rows": [
+    {
+      "mode": "332",
+      "pixelError": 15.042,
+      "ditherPixelError": 16.699,
+      "blockError": 14.792,
+      "ditherBlockError": 1.754,
+      "bytes": 6291,
+      "ditherBytes": 16360,
+      "validation": []
+    },
+    {
+      "mode": "median",
+      "pixelError": 10.667,
+      "ditherPixelError": 12.952,
+      "blockError": 9.5,
+      "ditherBlockError": 2.765,
+      "bytes": 8829,
+      "ditherBytes": 17100,
+      "validation": []
+    },
+    {
+      "mode": "octree",
+      "pixelError": 8.361,
+      "ditherPixelError": 9.883,
+      "blockError": 8.361,
+      "ditherBlockError": 2.24,
+      "bytes": 6509,
+      "ditherBytes": 13523,
+      "validation": []
+    }
+  ]
+}

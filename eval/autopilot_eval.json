@@ -1,0 +1,1447 @@
+{
+  "note": "多步交互模拟（连续采纳 k=5 建议直至收敛），非单步评测；3 个角色 seed × 7 种调度 × 最多 14 步。AUC 为未填率曲线下面积（越小越快收敛）。自适应权重由当前状态特征确定性给出，不训练、不调模型。离线研究，不改生产契约。",
+  "k": 5,
+  "maxSteps": 14,
+  "seeds": [
+    42,
+    7,
+    99
+  ],
+  "cases": [
+    {
+      "seed": 42,
+      "regions": 55,
+      "fillable": 22
+    },
+    {
+      "seed": 7,
+      "regions": 26,
+      "fillable": 12
+    },
+    {
+      "seed": 99,
+      "regions": 57,
+      "fillable": 19
+    }
+  ],
+  "autopilotFormula": "w = clamp(0.9 - 0.7·filledAreaRatio - 0.1·largeRemainingRatio, 0.2, 0.9)；_adj 变体再减 0.15·adjacentPotential",
+  "runs": [
+    {
+      "seed": 42,
+      "schedule": "fixed",
+      "fixedWeight": 0.0,
+      "curve": [
+        1.0,
+        0.9889,
+        0.895,
+        0.8765,
+        0.7372,
+        0.0064
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.9889,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 22,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.965,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.895,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 17,
+          "filledAreaRatio": 0.0111,
+          "largeRemainingRatio": 0.9759,
+          "adjacentPotential": 0.2353
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.8765,
+          "inheritedStep": 0,
+          "filledRegions": 10,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.1056,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.7372,
+          "inheritedStep": 1,
+          "filledRegions": 15,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.1243,
+          "largeRemainingRatio": 1.0,
+          "adjacentPotential": 0.1429
+        },
+        {
+          "step": 5,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.0064,
+          "inheritedStep": 0,
+          "filledRegions": 20,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.2645,
+          "largeRemainingRatio": 1.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 4.0008,
+      "stepsTo2pct": 5,
+      "finalUnfilled": 0.0064,
+      "inheritedTotal": 6,
+      "nSteps": 5
+    },
+    {
+      "seed": 42,
+      "schedule": "fixed",
+      "fixedWeight": 0.2,
+      "curve": [
+        1.0,
+        0.9889,
+        0.895,
+        0.8765,
+        0.7372,
+        0.0064
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.9889,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 22,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.965,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.895,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 17,
+          "filledAreaRatio": 0.0111,
+          "largeRemainingRatio": 0.9759,
+          "adjacentPotential": 0.2353
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.8765,
+          "inheritedStep": 0,
+          "filledRegions": 10,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.1056,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.7372,
+          "inheritedStep": 1,
+          "filledRegions": 15,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.1243,
+          "largeRemainingRatio": 1.0,
+          "adjacentPotential": 0.1429
+        },
+        {
+          "step": 5,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0064,
+          "inheritedStep": 0,
+          "filledRegions": 20,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.2645,
+          "largeRemainingRatio": 1.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 4.0008,
+      "stepsTo2pct": 5,
+      "finalUnfilled": 0.0064,
+      "inheritedTotal": 6,
+      "nSteps": 5
+    },
+    {
+      "seed": 42,
+      "schedule": "fixed",
+      "fixedWeight": 0.5,
+      "curve": [
+        1.0,
+        0.9255,
+        0.8398,
+        0.766,
+        0.013,
+        0.0064
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.9255,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 22,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.965,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.8398,
+          "inheritedStep": 3,
+          "filledRegions": 5,
+          "remainingRegions": 17,
+          "filledAreaRatio": 0.0749,
+          "largeRemainingRatio": 0.9695,
+          "adjacentPotential": 0.0588
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.766,
+          "inheritedStep": 0,
+          "filledRegions": 10,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.1613,
+          "largeRemainingRatio": 0.9691,
+          "adjacentPotential": 0.0833
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.013,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.2355,
+          "largeRemainingRatio": 0.9875,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 5,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.0064,
+          "inheritedStep": 0,
+          "filledRegions": 20,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9934,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 3.0475,
+      "stepsTo2pct": 4,
+      "finalUnfilled": 0.0064,
+      "inheritedTotal": 3,
+      "nSteps": 5
+    },
+    {
+      "seed": 42,
+      "schedule": "fixed",
+      "fixedWeight": 0.8,
+      "curve": [
+        1.0,
+        0.1239,
+        0.0479,
+        0.0241,
+        0.0087,
+        0.0064
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.1239,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 22,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.965,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0479,
+          "inheritedStep": 3,
+          "filledRegions": 5,
+          "remainingRegions": 17,
+          "filledAreaRatio": 0.8817,
+          "largeRemainingRatio": 0.7043,
+          "adjacentPotential": 0.1765
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0241,
+          "inheritedStep": 2,
+          "filledRegions": 10,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.9582,
+          "largeRemainingRatio": 0.2862,
+          "adjacentPotential": 0.1667
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0087,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.9821,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 5,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0064,
+          "inheritedStep": 2,
+          "filledRegions": 20,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9977,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 1.0
+        }
+      ],
+      "auc": 0.7078,
+      "stepsTo2pct": 4,
+      "finalUnfilled": 0.0064,
+      "inheritedTotal": 7,
+      "nSteps": 5
+    },
+    {
+      "seed": 42,
+      "schedule": "fixed",
+      "fixedWeight": 1.0,
+      "curve": [
+        1.0,
+        0.1239,
+        0.0464,
+        0.0234,
+        0.0087,
+        0.0064
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.1239,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 22,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.965,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0464,
+          "inheritedStep": 2,
+          "filledRegions": 5,
+          "remainingRegions": 17,
+          "filledAreaRatio": 0.8817,
+          "largeRemainingRatio": 0.7043,
+          "adjacentPotential": 0.1765
+        },
+        {
+          "step": 3,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0234,
+          "inheritedStep": 3,
+          "filledRegions": 10,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.9598,
+          "largeRemainingRatio": 0.1307,
+          "adjacentPotential": 0.25
+        },
+        {
+          "step": 4,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0087,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.9829,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 5,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0064,
+          "inheritedStep": 2,
+          "filledRegions": 20,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9977,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 1.0
+        }
+      ],
+      "auc": 0.7056,
+      "stepsTo2pct": 4,
+      "finalUnfilled": 0.0064,
+      "inheritedTotal": 7,
+      "nSteps": 5
+    },
+    {
+      "seed": 42,
+      "schedule": "autopilot",
+      "fixedWeight": null,
+      "curve": [
+        1.0,
+        0.1239,
+        0.0887,
+        0.0519,
+        0.0318,
+        0.0064
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.803,
+          "afterUnfilled": 0.1239,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 22,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.965,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.212,
+          "afterUnfilled": 0.0887,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 17,
+          "filledAreaRatio": 0.8817,
+          "largeRemainingRatio": 0.7043,
+          "adjacentPotential": 0.1765
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0519,
+          "inheritedStep": 2,
+          "filledRegions": 10,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.9172,
+          "largeRemainingRatio": 0.6676,
+          "adjacentPotential": 0.1667
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0318,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.9542,
+          "largeRemainingRatio": 0.7055,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 5,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0064,
+          "inheritedStep": 0,
+          "filledRegions": 20,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9744,
+          "largeRemainingRatio": 1.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.7995,
+      "stepsTo2pct": 5,
+      "finalUnfilled": 0.0064,
+      "inheritedTotal": 7,
+      "nSteps": 5
+    },
+    {
+      "seed": 42,
+      "schedule": "autopilot_adj",
+      "fixedWeight": null,
+      "curve": [
+        1.0,
+        0.1239,
+        0.0887,
+        0.0519,
+        0.0318,
+        0.0064
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.803,
+          "afterUnfilled": 0.1239,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 22,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.965,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0887,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 17,
+          "filledAreaRatio": 0.8817,
+          "largeRemainingRatio": 0.7043,
+          "adjacentPotential": 0.1765
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0519,
+          "inheritedStep": 2,
+          "filledRegions": 10,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.9172,
+          "largeRemainingRatio": 0.6676,
+          "adjacentPotential": 0.1667
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0318,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.9542,
+          "largeRemainingRatio": 0.7055,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 5,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0064,
+          "inheritedStep": 0,
+          "filledRegions": 20,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9744,
+          "largeRemainingRatio": 1.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.7995,
+      "stepsTo2pct": 5,
+      "finalUnfilled": 0.0064,
+      "inheritedTotal": 7,
+      "nSteps": 5
+    },
+    {
+      "seed": 7,
+      "schedule": "fixed",
+      "fixedWeight": 0.0,
+      "curve": [
+        1.0,
+        0.9869,
+        0.066,
+        0.0035
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.9869,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.984,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.066,
+          "inheritedStep": 4,
+          "filledRegions": 5,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.0132,
+          "largeRemainingRatio": 0.9971,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.0035,
+          "inheritedStep": 1,
+          "filledRegions": 10,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9373,
+          "largeRemainingRatio": 1.0,
+          "adjacentPotential": 0.5
+        }
+      ],
+      "auc": 1.55465,
+      "stepsTo2pct": 3,
+      "finalUnfilled": 0.0035,
+      "inheritedTotal": 5,
+      "nSteps": 3
+    },
+    {
+      "seed": 7,
+      "schedule": "fixed",
+      "fixedWeight": 0.2,
+      "curve": [
+        1.0,
+        0.9869,
+        0.066,
+        0.0035
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.9869,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.984,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.066,
+          "inheritedStep": 4,
+          "filledRegions": 5,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.0132,
+          "largeRemainingRatio": 0.9971,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0035,
+          "inheritedStep": 1,
+          "filledRegions": 10,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9373,
+          "largeRemainingRatio": 1.0,
+          "adjacentPotential": 0.5
+        }
+      ],
+      "auc": 1.55465,
+      "stepsTo2pct": 3,
+      "finalUnfilled": 0.0035,
+      "inheritedTotal": 5,
+      "nSteps": 3
+    },
+    {
+      "seed": 7,
+      "schedule": "fixed",
+      "fixedWeight": 0.5,
+      "curve": [
+        1.0,
+        0.0609,
+        0.0083,
+        0.0035
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.0609,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.984,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.0083,
+          "inheritedStep": 4,
+          "filledRegions": 5,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.9424,
+          "largeRemainingRatio": 0.8212,
+          "adjacentPotential": 0.5714
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.0035,
+          "inheritedStep": 0,
+          "filledRegions": 10,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9952,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.57095,
+      "stepsTo2pct": 2,
+      "finalUnfilled": 0.0035,
+      "inheritedTotal": 4,
+      "nSteps": 3
+    },
+    {
+      "seed": 7,
+      "schedule": "fixed",
+      "fixedWeight": 0.8,
+      "curve": [
+        1.0,
+        0.0244,
+        0.0083,
+        0.0035
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0244,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.984,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0083,
+          "inheritedStep": 4,
+          "filledRegions": 5,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.979,
+          "largeRemainingRatio": 0.2375,
+          "adjacentPotential": 0.5714
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0035,
+          "inheritedStep": 0,
+          "filledRegions": 10,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9952,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.53445,
+      "stepsTo2pct": 2,
+      "finalUnfilled": 0.0035,
+      "inheritedTotal": 4,
+      "nSteps": 3
+    },
+    {
+      "seed": 7,
+      "schedule": "fixed",
+      "fixedWeight": 1.0,
+      "curve": [
+        1.0,
+        0.0244,
+        0.0083,
+        0.0035
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0244,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.984,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0083,
+          "inheritedStep": 4,
+          "filledRegions": 5,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.979,
+          "largeRemainingRatio": 0.2375,
+          "adjacentPotential": 0.5714
+        },
+        {
+          "step": 3,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0035,
+          "inheritedStep": 0,
+          "filledRegions": 10,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9952,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.53445,
+      "stepsTo2pct": 2,
+      "finalUnfilled": 0.0035,
+      "inheritedTotal": 4,
+      "nSteps": 3
+    },
+    {
+      "seed": 7,
+      "schedule": "autopilot",
+      "fixedWeight": null,
+      "curve": [
+        1.0,
+        0.0244,
+        0.009,
+        0.0035
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.802,
+          "afterUnfilled": 0.0244,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.984,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.009,
+          "inheritedStep": 4,
+          "filledRegions": 5,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.979,
+          "largeRemainingRatio": 0.2375,
+          "adjacentPotential": 0.5714
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.204,
+          "afterUnfilled": 0.0035,
+          "inheritedStep": 0,
+          "filledRegions": 10,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9944,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.53515,
+      "stepsTo2pct": 2,
+      "finalUnfilled": 0.0035,
+      "inheritedTotal": 4,
+      "nSteps": 3
+    },
+    {
+      "seed": 7,
+      "schedule": "autopilot_adj",
+      "fixedWeight": null,
+      "curve": [
+        1.0,
+        0.0244,
+        0.009,
+        0.0035
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.802,
+          "afterUnfilled": 0.0244,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 12,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.984,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.009,
+          "inheritedStep": 4,
+          "filledRegions": 5,
+          "remainingRegions": 7,
+          "filledAreaRatio": 0.979,
+          "largeRemainingRatio": 0.2375,
+          "adjacentPotential": 0.5714
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.204,
+          "afterUnfilled": 0.0035,
+          "inheritedStep": 0,
+          "filledRegions": 10,
+          "remainingRegions": 2,
+          "filledAreaRatio": 0.9944,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.53515,
+      "stepsTo2pct": 2,
+      "finalUnfilled": 0.0035,
+      "inheritedTotal": 4,
+      "nSteps": 3
+    },
+    {
+      "seed": 99,
+      "schedule": "fixed",
+      "fixedWeight": 0.0,
+      "curve": [
+        1.0,
+        0.9913,
+        0.9291,
+        0.0971,
+        0.0119
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.9913,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 19,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.9291,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 14,
+          "filledAreaRatio": 0.0088,
+          "largeRemainingRatio": 0.9879,
+          "adjacentPotential": 0.5
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.0971,
+          "inheritedStep": 3,
+          "filledRegions": 10,
+          "remainingRegions": 9,
+          "filledAreaRatio": 0.0718,
+          "largeRemainingRatio": 0.9903,
+          "adjacentPotential": 0.3333
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.0,
+          "afterUnfilled": 0.0119,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 4,
+          "filledAreaRatio": 0.9138,
+          "largeRemainingRatio": 0.9607,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 2.52345,
+      "stepsTo2pct": 4,
+      "finalUnfilled": 0.0119,
+      "inheritedTotal": 8,
+      "nSteps": 4
+    },
+    {
+      "seed": 99,
+      "schedule": "fixed",
+      "fixedWeight": 0.2,
+      "curve": [
+        1.0,
+        0.9913,
+        0.9291,
+        0.0971,
+        0.0119
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.9913,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 19,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.9291,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 14,
+          "filledAreaRatio": 0.0088,
+          "largeRemainingRatio": 0.9879,
+          "adjacentPotential": 0.5
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0971,
+          "inheritedStep": 3,
+          "filledRegions": 10,
+          "remainingRegions": 9,
+          "filledAreaRatio": 0.0718,
+          "largeRemainingRatio": 0.9903,
+          "adjacentPotential": 0.3333
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0119,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 4,
+          "filledAreaRatio": 0.9138,
+          "largeRemainingRatio": 0.9607,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 2.52345,
+      "stepsTo2pct": 4,
+      "finalUnfilled": 0.0119,
+      "inheritedTotal": 8,
+      "nSteps": 4
+    },
+    {
+      "seed": 99,
+      "schedule": "fixed",
+      "fixedWeight": 0.5,
+      "curve": [
+        1.0,
+        0.1867,
+        0.1085,
+        0.0222,
+        0.0119
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.1867,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 19,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.1085,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 14,
+          "filledAreaRatio": 0.8231,
+          "largeRemainingRatio": 0.913,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.0222,
+          "inheritedStep": 2,
+          "filledRegions": 10,
+          "remainingRegions": 9,
+          "filledAreaRatio": 0.9023,
+          "largeRemainingRatio": 0.8843,
+          "adjacentPotential": 0.2222
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.5,
+          "afterUnfilled": 0.0119,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 4,
+          "filledAreaRatio": 0.9895,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.82335,
+      "stepsTo2pct": 4,
+      "finalUnfilled": 0.0119,
+      "inheritedTotal": 7,
+      "nSteps": 4
+    },
+    {
+      "seed": 99,
+      "schedule": "fixed",
+      "fixedWeight": 0.8,
+      "curve": [
+        1.0,
+        0.0565,
+        0.0325,
+        0.0182,
+        0.0119
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0565,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 19,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0325,
+          "inheritedStep": 2,
+          "filledRegions": 5,
+          "remainingRegions": 14,
+          "filledAreaRatio": 0.9549,
+          "largeRemainingRatio": 0.5388,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0182,
+          "inheritedStep": 2,
+          "filledRegions": 10,
+          "remainingRegions": 9,
+          "filledAreaRatio": 0.9792,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.4444
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.8,
+          "afterUnfilled": 0.0119,
+          "inheritedStep": 3,
+          "filledRegions": 15,
+          "remainingRegions": 4,
+          "filledAreaRatio": 0.9936,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.75
+        }
+      ],
+      "auc": 0.61315,
+      "stepsTo2pct": 3,
+      "finalUnfilled": 0.0119,
+      "inheritedTotal": 7,
+      "nSteps": 4
+    },
+    {
+      "seed": 99,
+      "schedule": "fixed",
+      "fixedWeight": 1.0,
+      "curve": [
+        1.0,
+        0.0565,
+        0.0325,
+        0.0182,
+        0.0119
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0565,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 19,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0325,
+          "inheritedStep": 2,
+          "filledRegions": 5,
+          "remainingRegions": 14,
+          "filledAreaRatio": 0.9549,
+          "largeRemainingRatio": 0.5388,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 3,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0182,
+          "inheritedStep": 2,
+          "filledRegions": 10,
+          "remainingRegions": 9,
+          "filledAreaRatio": 0.9792,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.4444
+        },
+        {
+          "step": 4,
+          "ruleWeight": 1.0,
+          "afterUnfilled": 0.0119,
+          "inheritedStep": 3,
+          "filledRegions": 15,
+          "remainingRegions": 4,
+          "filledAreaRatio": 0.9936,
+          "largeRemainingRatio": 0.0,
+          "adjacentPotential": 0.75
+        }
+      ],
+      "auc": 0.61315,
+      "stepsTo2pct": 3,
+      "finalUnfilled": 0.0119,
+      "inheritedTotal": 7,
+      "nSteps": 4
+    },
+    {
+      "seed": 99,
+      "schedule": "autopilot",
+      "fixedWeight": null,
+      "curve": [
+        1.0,
+        0.0565,
+        0.0452,
+        0.031,
+        0.0119
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.802,
+          "afterUnfilled": 0.0565,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 19,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0452,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 14,
+          "filledAreaRatio": 0.9549,
+          "largeRemainingRatio": 0.5388,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.031,
+          "inheritedStep": 2,
+          "filledRegions": 10,
+          "remainingRegions": 9,
+          "filledAreaRatio": 0.9663,
+          "largeRemainingRatio": 0.6002,
+          "adjacentPotential": 0.3333
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0119,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 4,
+          "filledAreaRatio": 0.9807,
+          "largeRemainingRatio": 0.6736,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.63865,
+      "stepsTo2pct": 4,
+      "finalUnfilled": 0.0119,
+      "inheritedTotal": 7,
+      "nSteps": 4
+    },
+    {
+      "seed": 99,
+      "schedule": "autopilot_adj",
+      "fixedWeight": null,
+      "curve": [
+        1.0,
+        0.0565,
+        0.0452,
+        0.031,
+        0.0119
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "ruleWeight": 0.802,
+          "afterUnfilled": 0.0565,
+          "inheritedStep": 0,
+          "filledRegions": 0,
+          "remainingRegions": 19,
+          "filledAreaRatio": 0.0,
+          "largeRemainingRatio": 0.9792,
+          "adjacentPotential": 0.0
+        },
+        {
+          "step": 2,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0452,
+          "inheritedStep": 5,
+          "filledRegions": 5,
+          "remainingRegions": 14,
+          "filledAreaRatio": 0.9549,
+          "largeRemainingRatio": 0.5388,
+          "adjacentPotential": 0.2857
+        },
+        {
+          "step": 3,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.031,
+          "inheritedStep": 2,
+          "filledRegions": 10,
+          "remainingRegions": 9,
+          "filledAreaRatio": 0.9663,
+          "largeRemainingRatio": 0.6002,
+          "adjacentPotential": 0.3333
+        },
+        {
+          "step": 4,
+          "ruleWeight": 0.2,
+          "afterUnfilled": 0.0119,
+          "inheritedStep": 0,
+          "filledRegions": 15,
+          "remainingRegions": 4,
+          "filledAreaRatio": 0.9807,
+          "largeRemainingRatio": 0.6736,
+          "adjacentPotential": 0.0
+        }
+      ],
+      "auc": 0.63865,
+      "stepsTo2pct": 4,
+      "finalUnfilled": 0.0119,
+      "inheritedTotal": 7,
+      "nSteps": 4
+    }
+  ],
+  "winners": {
+    "42": {
+      "bestAuc": "fixed:1.0",
+      "bestFixedAuc": "fixed:1.0",
+      "adaptiveBeatsBestFixed": false,
+      "aucBySchedule": {
+        "fixed:0.0": 4.0008,
+        "fixed:0.2": 4.0008,
+        "fixed:0.5": 3.0475,
+        "fixed:0.8": 0.7078,
+        "fixed:1.0": 0.7056,
+        "autopilot": 0.7995,
+        "autopilot_adj": 0.7995
+      }
+    },
+    "7": {
+      "bestAuc": "fixed:0.8",
+      "bestFixedAuc": "fixed:0.8",
+      "adaptiveBeatsBestFixed": false,
+      "aucBySchedule": {
+        "fixed:0.0": 1.55465,
+        "fixed:0.2": 1.55465,
+        "fixed:0.5": 0.57095,
+        "fixed:0.8": 0.53445,
+        "fixed:1.0": 0.53445,
+        "autopilot": 0.53515,
+        "autopilot_adj": 0.53515
+      }
+    },
+    "99": {
+      "bestAuc": "fixed:0.8",
+      "bestFixedAuc": "fixed:0.8",
+      "adaptiveBeatsBestFixed": false,
+      "aucBySchedule": {
+        "fixed:0.0": 2.52345,
+        "fixed:0.2": 2.52345,
+        "fixed:0.5": 0.82335,
+        "fixed:0.8": 0.61315,
+        "fixed:1.0": 0.61315,
+        "autopilot": 0.63865,
+        "autopilot_adj": 0.63865
+      }
+    }
+  },
+  "adaptiveWinsOverBestFixed": 0,
+  "vsProductionDefault": {
+    "fixed:0.5 meanAuc": 1.4806,
+    "autopilot": {
+      "notWorse": true,
+      "strictlyBetterCount": 3,
+      "meanAuc": 0.65777
+    },
+    "autopilot_adj": {
+      "notWorse": true,
+      "strictlyBetterCount": 3,
+      "meanAuc": 0.65777
+    }
+  },
+  "conclusion": "非等权动态调度**不加入生产**：自适应方案 0/3 胜过最优固定档，相对默认 0.5 的 3/3 次严格更优全部来自档位偏移而非动态性。真正的分析发现是：多步连续创作里 w=0.8 的均值 AUC 0.61847 远优于默认 0.5 的 1.4806，且累计邻色继承在 3/3 个角色上不减少（颜色继承与名次权重解耦）。因此产品动作是**把默认档改为 0.8**，而不是加一个自动调度器。差距清单第 4 项的剩余方向就此收敛为明确结论。",
+  "coverageVsDefault": {
+    "meanAucDefault": 1.4806,
+    "meanAucCoverage": 0.61847,
+    "perSeed": [
+      {
+        "seed": 42,
+        "aucGain": 2.3397,
+        "inheritedDefault": 3,
+        "inheritedCoverage": 7,
+        "inheritedNotWorse": true
+      },
+      {
+        "seed": 7,
+        "aucGain": 0.0365,
+        "inheritedDefault": 4,
+        "inheritedCoverage": 4,
+        "inheritedNotWorse": true
+      },
+      {
+        "seed": 99,
+        "aucGain": 0.2102,
+        "inheritedDefault": 7,
+        "inheritedCoverage": 7,
+        "inheritedNotWorse": true
+      }
+    ],
+    "inheritanceNotWorseInAllSeeds": true,
+    "finding": "hybrid 的颜色始终继承 diffusion 完整榜，权重只改变名次顺序、不改变颜色来源；因此在**多步完整创作流程**里高覆盖率档更快收敛且累计邻色继承不减少，单步评测得出的『覆盖率与邻色是权衡』直觉在连续使用中不成立。"
+  },
+  "productDecision": {
+    "addAutopilotToProduction": false,
+    "reason": "自适应调度 0/3 胜过最优固定档，收益全部来自『把权重从 0.5 挪到 0.8』而非动态性本身；增加自动档会扩大契约与双运行时维护面而无额外收益。",
+    "change": "把工作台建议权重的**产品默认档**由 balanced 0.5 改为 coverage 0.8；算法默认 `BORDA_WEIGHTS` 仍为等权 0.5（CLI / evaluate / 结构指纹依赖它），三档手动预设与 off 行为不变。",
+    "scope": "仅 UI 默认选中项；不改 provider 契约、不改引擎默认、不改任何既有评测口径。"
+  }
+}

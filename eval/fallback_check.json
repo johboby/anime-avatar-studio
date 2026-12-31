@@ -1,0 +1,67 @@
+{
+  "note": "Playwright 在页面脚本执行前屏蔽 window.Worker，模拟 Worker 不可用的真实用户环境；页面为唯一发布目录 dist/index.html（file://）。降级路径 = 主线程一次性编码 + 自动回退 512px + 建议位主线程降级。耗时随机器负载波动，以本 json 最新一次结果为准。",
+  "generatedAt": "2026-12-31T01:24:40.455Z",
+  "url": "file:///data/workspace/anime-avatar-studio/dist/index.html",
+  "loadMs": 803,
+  "status": "角色 char-42 · seed 42资产版本 0.1.0 · 快照 4668d2a3部件 8/8 · 图层 9 · 图元 31校验 PASS · 兼容冲突 0组合空间约 3,888 · 画布 512px渲染 0.5 ms · 撤销栈 0 · 上色笔触 0Worker 未启用（主线程降级） · 动画 停止 · 建议位 开建议来源 主线程 · 姿态预设 5 组",
+  "workerDisabled": true,
+  "workerCtorUndefined": true,
+  "externalNetworkRequests": [],
+  "zeroExternalRequests": true,
+  "pageErrors": [],
+  "exports": [
+    {
+      "name": "apng_1024",
+      "ok": true,
+      "wallMs": 894,
+      "downloadBytes": 1500344,
+      "outputDims": [
+        512,
+        512
+      ],
+      "format": "apng",
+      "downgradedTo512": true,
+      "messageHasDowngradeTag": true,
+      "noStreamClaim": true,
+      "message": "APNG 48 帧 · 1465KB · 512px · APNG 全帧 · 主线程编码 · 降级回退"
+    },
+    {
+      "name": "gif_delta_1024",
+      "ok": true,
+      "wallMs": 794,
+      "downloadBytes": 364469,
+      "outputDims": [
+        512,
+        512
+      ],
+      "format": "gif",
+      "downgradedTo512": true,
+      "messageHasDowngradeTag": true,
+      "noStreamClaim": true,
+      "message": "GIF 48 帧 · 356KB · 512px · 帧差分（一次性） · 主线程编码 · 降级回退"
+    },
+    {
+      "name": "gif_median_1024",
+      "ok": true,
+      "wallMs": 757,
+      "downloadBytes": 538840,
+      "outputDims": [
+        512,
+        512
+      ],
+      "format": "gif",
+      "downgradedTo512": true,
+      "messageHasDowngradeTag": true,
+      "noStreamClaim": true,
+      "message": "GIF 48 帧 · 526KB · 512px · 中位切割（一次性） · 主线程编码 · 降级回退"
+    }
+  ],
+  "paint": {
+    "ran": true,
+    "stroke": true,
+    "localSuggestion": true,
+    "suggestInfo": "5 条候选 · 首选 #20（置信 0.9055）· 面积优先 · 主线程降级",
+    "status": "角色 char-42 · seed 42资产版本 0.1.0 · 快照 4668d2a3部件 8/8 · 图层 9 · 图元 31校验 PASS · 兼容冲突 0组合空间约 3,888 · 画布 512px渲染 15.1 ms · 撤销栈 0 · 上色笔触 6 · 未填率 2.1%Worker 未启用（主线程降级） · 动画 停止 · 建议位 开建议来源 主线程降级 · 姿态预设 5 组增量上色：已染 6 区域 · 索引命中 251,0"
+  },
+  "decision": "GO"
+}

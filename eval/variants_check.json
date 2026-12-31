@@ -1,0 +1,81 @@
+{
+  "note": "真实 Chromium 下 http 静态托管的变体板实测；候选 seed 序列与联系表布局与 Python CLI 产物逐项比对，390px 手机视口验证 CSS 缩放后点击换算。耗时/像素数随机器与字体环境波动，以本 json 最新一次为准。",
+  "generatedAt": "2026-12-31T01:24:52.179Z",
+  "origin": "http://127.0.0.1:38189",
+  "url": "http://127.0.0.1:38189/dist/index.html",
+  "workerEnabled": true,
+  "externalNetworkRequests": [],
+  "zeroExternalRequests": true,
+  "sameOriginRequestCount": 14,
+  "pageErrors": [],
+  "baseId": "4242",
+  "board": {
+    "width": 512,
+    "height": 256,
+    "cssWidth": 744,
+    "cssHeight": 373,
+    "nonWhitePixels": 38015,
+    "message": "8 个候选 · 基于 char-4242 · 部件组合唯一 8/8 · 点击格子采纳"
+  },
+  "crossRuntime": {
+    "seedsMatch": true,
+    "metaMatch": true,
+    "pythonSeeds": [
+      2139320450,
+      1309698411,
+      3814612217,
+      4000565480,
+      807008196,
+      3991501481,
+      2788087811,
+      1625811790
+    ],
+    "jsSeeds": [
+      2139320450,
+      1309698411,
+      3814612217,
+      4000565480,
+      807008196,
+      3991501481,
+      2788087811,
+      1625811790
+    ],
+    "pythonComboDiversity": 1,
+    "pythonValidationErrors": 0
+  },
+  "adopt": {
+    "targetSeed": 3814612217,
+    "adoptedId": "3814612217",
+    "adoptedSeed": "3814612217",
+    "correct": true,
+    "staleTagged": true
+  },
+  "rebuild": {
+    "message": "8 个候选 · 基于 char-3814612217 · 部件组合唯一 8/8 · 点击格子采纳",
+    "base": "3814612217",
+    "matchesAdopted": true
+  },
+  "n12": {
+    "width": 512,
+    "height": 384,
+    "message": "12 个候选 · 基于 char-3814612217 · 部件组合唯一 12/12 · 点击格子采纳"
+  },
+  "sheet": {
+    "downloadBytes": 75804,
+    "dims": [
+      512,
+      384
+    ],
+    "ok": true
+  },
+  "mobile": {
+    "attrW": 512,
+    "cssW": 344,
+    "noOverflow": true,
+    "targetSeed": 2139320450,
+    "adoptedId": "2139320450",
+    "adoptedSeed": "2139320450",
+    "correct": true
+  },
+  "decision": "GO"
+}

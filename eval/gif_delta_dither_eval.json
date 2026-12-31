@@ -1,0 +1,22 @@
+{
+  "note": "帧差分模式下只在变化矩形内的变化像素做 Floyd–Steinberg；局部色表项数、变化矩形与透明索引语义均不变。首帧仍为中位切割非抖动基线。",
+  "canvas": 128,
+  "frames": 12,
+  "blockSize": 4,
+  "formulaGateFirstFrameError": 0.1102,
+  "base": {
+    "bytes": 20561,
+    "pixelError": 0.1634,
+    "blockMeanError": 0.076
+  },
+  "dither": {
+    "bytes": 20487,
+    "pixelError": 0.1626,
+    "blockMeanError": 0.0756
+  },
+  "changedPixels": 5468,
+  "blockErrorChange": -0.0004,
+  "pixelErrorChange": -0.0008,
+  "bytesChange": -74,
+  "conclusion": "见 blockErrorChange / pixelErrorChange / bytesChange；不得只按体积或单一误差断言优劣"
+}

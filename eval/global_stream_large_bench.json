@@ -1,0 +1,14 @@
+{
+  "note": "1024px×48 帧流式全局色表（中位切割）编码链路基准：压缩帧缓存 + finish 时两遍解压。与 GIF 帧差分 / APNG 局部帧基准同一组程序化帧；不含画布真实绘制成本，不等于浏览器端交互耗时；耗时随机器负载波动，以本 json 最新一次结果为准。",
+  "canvas": 1024,
+  "frames": 48,
+  "totalMs": 4245,
+  "encodeMs": 797,
+  "finishMs": 3448,
+  "outputBytes": 117057,
+  "compressedBytesSum": 249918,
+  "cacheBytes": 249918,
+  "cacheRatioOfRaw": 0.0012,
+  "rawBytes": 201326592,
+  "validation": []
+}

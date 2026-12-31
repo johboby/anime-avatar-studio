@@ -1,0 +1,36 @@
+{
+  "rounds": 60,
+  "registryVersion": "0.1.0",
+  "wallSeconds": 18.25,
+  "workflow": "generate→validate→render→svg→analyze→colorize→snapshot",
+  "metrics": {
+    "异常轮数": 60,
+    "契约校验错误数": 0,
+    "上色越界像素": 0,
+    "被拒笔触数": 0,
+    "单轮时延P50(ms)": null,
+    "单轮时延P95(ms)": 0,
+    "单轮时延最大(ms)": null,
+    "起止RSS(MB)": [
+      19.1,
+      36.0
+    ],
+    "RSS增长(MB)": 17.0,
+    "未填率均值": null
+  },
+  "exceptions": [
+    "round 0: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 1: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 2: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 3: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 4: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 5: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 6: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 7: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 8: AttributeError: module 'core.character' has no attribute 'snapshot'",
+    "round 9: AttributeError: module 'core.character' has no attribute 'snapshot'"
+  ],
+  "errors": [],
+  "note": "短时连续压测基线，非 8 小时长时稳定性测试；RSS 受 Python 分配器影响，仅作回归参考",
+  "pass": false
+}

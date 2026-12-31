@@ -1,0 +1,195 @@
+{
+  "schema": "aas.animation/0.1",
+  "id": "clip_viseme",
+  "name": "演示音素轨",
+  "fps": 24,
+  "duration": 2.0,
+  "loop": true,
+  "tracks": {
+    "smile": [
+      {
+        "t": 0.0,
+        "v": 0.0,
+        "easing": "linear"
+      },
+      {
+        "t": 0.0,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.16,
+        "v": 0.1,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.32,
+        "v": 0.85,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.58,
+        "v": 0.455,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.82,
+        "v": 0.25,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.1,
+        "v": 0.22,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.34,
+        "v": 0.7,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.58,
+        "v": 0.34,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.82,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 2.0,
+        "v": 0.0,
+        "easing": "smooth"
+      }
+    ],
+    "browRaise": [
+      {
+        "t": 0.0,
+        "v": 0.0,
+        "easing": "linear"
+      },
+      {
+        "t": 0.0,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.16,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.32,
+        "v": 0.3,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.58,
+        "v": 0.18,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.82,
+        "v": 0.45,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.1,
+        "v": 0.245,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.34,
+        "v": 0.1,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.58,
+        "v": 0.04,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.82,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 2.0,
+        "v": 0.0,
+        "easing": "smooth"
+      }
+    ],
+    "mouthOpen": [
+      {
+        "t": 0.0,
+        "v": 0.0,
+        "easing": "linear"
+      },
+      {
+        "t": 0.0,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.16,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.32,
+        "v": 1.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.58,
+        "v": 0.27,
+        "easing": "smooth"
+      },
+      {
+        "t": 0.82,
+        "v": 0.85,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.1,
+        "v": 0.385,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.34,
+        "v": 0.65,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.58,
+        "v": 0.12,
+        "easing": "smooth"
+      },
+      {
+        "t": 1.82,
+        "v": 0.0,
+        "easing": "smooth"
+      },
+      {
+        "t": 2.0,
+        "v": 0.0,
+        "easing": "smooth"
+      }
+    ]
+  },
+  "visemeSource": {
+    "schema": "aas.viseme/0.1",
+    "eventCount": 9,
+    "shapes": [
+      "A",
+      "E",
+      "F",
+      "I",
+      "M",
+      "O",
+      "U",
+      "sil"
+    ]
+  }
+}
