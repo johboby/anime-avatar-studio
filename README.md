@@ -1,5 +1,9 @@
 # anime-avatar-studio
 
+**在线阅读**：[GitHub](https://github.com/johboby/anime-avatar-studio) ｜ [Gitee](https://gitee.com/deepcy/anime-avatar-studio) ｜ [GitCode](https://gitcode.com/a313136031/anime-avatar-studio)
+**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/anime-avatar-studio/wiki)
+
+
 **不使用大模型的动漫角色生成原型**：分层部件拼装 + 参数化表情/姿态 + 规则上色 + 多格式导出。
 对应《动漫人物生成非大模型技术调研（产品化改进版）》报告里的「路线一：资产优先的 2D 角色工作室」可运行实现。
 
@@ -1041,3 +1045,17 @@ TC-15（半透明/渐变区域豁免）描述的场景，不是待修复的 bug�
 
 > 示例部件库为本项目原创几何图元（CC0-1.0），仅用于原型演示；
 > 商用产品的资产供给、创作者生态与授权体系需按报告第十一、十三章另行建设。
+
+## 相关项目
+
+- [code2video](https://github.com/johboby/code2video) — 写清楚想要什么视频，自动安排镜头旁白字幕配乐并出片
+- [lac-reference](https://github.com/johboby/lac-reference) — LAC（Layers as Code）图像编辑规格的可运行参考实现
+- [shuangxian-web-prototype](https://github.com/johboby/shuangxian-web-prototype) — 面向弱势场景的非视觉辅助双线原型
+
+## 联系与交流
+
+- **公众号**：揽月界（企业介绍与产品动态）
+- **邮箱**：samhoclub@163.com
+- **微信**：cy321one
+- **博客**：https://johboby.github.io/lanyuejie-blog/
+- **问题反馈**：提交 [Issues](https://github.com/johboby/anime-avatar-studio/issues)，或通过邮箱/微信联系
