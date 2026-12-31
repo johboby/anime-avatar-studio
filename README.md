@@ -3,6 +3,8 @@
 **在线阅读**：[GitHub](https://github.com/johboby/anime-avatar-studio) ｜ [Gitee](https://gitee.com/deepcy/anime-avatar-studio) ｜ [GitCode](https://gitcode.com/a313136031/anime-avatar-studio)
 **详细文档**：[docs/index.md](docs/index.md)
 
+![GitHub](https://img.shields.io/badge/GitHub-johboby-181717?logo=github) ![Gitee](https://img.shields.io/badge/Gitee-deepcy-C71D23?logo=gitee) ![GitCode](https://img.shields.io/badge/GitCode-a313136031-0096FF) ![License](https://img.shields.io/badge/License-MIT-green)
+
 
 **不使用大模型的动漫角色生成原型**：分层部件拼装 + 参数化表情/姿态 + 规则上色 + 多格式导出。
 对应《动漫人物生成非大模型技术调研（产品化改进版）》报告里的「路线一：资产优先的 2D 角色工作室」可运行实现。
